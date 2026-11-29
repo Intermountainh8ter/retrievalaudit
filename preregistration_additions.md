@@ -189,3 +189,22 @@ always-withhold false-withhold fraction differs from the supported share.
 
 Synthetic fixture; it shows what the stated score distributions imply, not any
 real verifier.
+
+## 2026-11-29T22:17:43Z abstention-flip proposal:11ad276bfd5d393f80ad93eef926886595772ea56ea4de546fd5a9241dcab8c7
+
+Hypothesis: on a 3000-question seeded synthetic fixture (seed 7; 60% truly
+answerable; verifier score Beta(5,2) if answerable, Beta(2,5) otherwise; each
+relevant item unjudged with probability u; a question is labeled
+should-abstain unless a relevant item is judged), label accuracy of the
+threshold responder at 0.5 falls below always-abstain accuracy first at an
+unlabeled share between 0.45 and 0.55 (about 0.5 on the 0.05 grid; analytic
+crossing about 0.46), and never-abstain accuracy stays below the threshold
+responder at every grid point.
+
+Metric: /abstention/rank_flip_unlabeled_share (expected 0.45-0.55).
+
+Falsifier: rank-flip share outside 0.45-0.55 or absent, or never-abstain
+accuracy at or above the threshold responder at any grid point.
+
+Synthetic fixture; it shows what the stated assumptions imply, not any real
+judgment set.

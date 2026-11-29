@@ -16,6 +16,7 @@ use rand::SeedableRng;
 pub mod abstain;
 pub mod coverage;
 pub mod ladder;
+pub mod abstention_flip;
 pub mod sharedwrong;
 pub mod strictness;
 pub mod threshold_sweep;

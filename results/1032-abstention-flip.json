@@ -1,0 +1,167 @@
+{
+  "abstention": {
+    "answerable_rate": 0.6,
+    "n_grid": 20,
+    "n_questions": 3000,
+    "never_abstain_below_threshold_everywhere": true,
+    "rank_flip_unlabeled_share": 0.5,
+    "rows": [
+      {
+        "always_abstain_accuracy": 0.3933333333333333,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.6066666666666667,
+        "threshold_accuracy": 0.89,
+        "unlabeled_share": 0.0
+      },
+      {
+        "always_abstain_accuracy": 0.426,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.574,
+        "threshold_accuracy": 0.8653333333333333,
+        "unlabeled_share": 0.05
+      },
+      {
+        "always_abstain_accuracy": 0.45866666666666667,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.5413333333333333,
+        "threshold_accuracy": 0.8386666666666667,
+        "unlabeled_share": 0.1
+      },
+      {
+        "always_abstain_accuracy": 0.4846666666666667,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.5153333333333333,
+        "threshold_accuracy": 0.8166666666666667,
+        "unlabeled_share": 0.15
+      },
+      {
+        "always_abstain_accuracy": 0.5123333333333333,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.4876666666666667,
+        "threshold_accuracy": 0.7983333333333333,
+        "unlabeled_share": 0.2
+      },
+      {
+        "always_abstain_accuracy": 0.541,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.459,
+        "threshold_accuracy": 0.7743333333333333,
+        "unlabeled_share": 0.25
+      },
+      {
+        "always_abstain_accuracy": 0.569,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.431,
+        "threshold_accuracy": 0.7523333333333333,
+        "unlabeled_share": 0.3
+      },
+      {
+        "always_abstain_accuracy": 0.5966666666666667,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.4033333333333333,
+        "threshold_accuracy": 0.7326666666666667,
+        "unlabeled_share": 0.35
+      },
+      {
+        "always_abstain_accuracy": 0.6293333333333333,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.37066666666666664,
+        "threshold_accuracy": 0.7066666666666667,
+        "unlabeled_share": 0.4
+      },
+      {
+        "always_abstain_accuracy": 0.6576666666666666,
+        "always_abstain_beats_threshold": false,
+        "never_abstain_accuracy": 0.3423333333333333,
+        "threshold_accuracy": 0.685,
+        "unlabeled_share": 0.45
+      },
+      {
+        "always_abstain_accuracy": 0.6893333333333334,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.31066666666666665,
+        "threshold_accuracy": 0.662,
+        "unlabeled_share": 0.5
+      },
+      {
+        "always_abstain_accuracy": 0.7196666666666667,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.2803333333333333,
+        "threshold_accuracy": 0.639,
+        "unlabeled_share": 0.55
+      },
+      {
+        "always_abstain_accuracy": 0.7576666666666667,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.24233333333333335,
+        "threshold_accuracy": 0.6063333333333333,
+        "unlabeled_share": 0.6
+      },
+      {
+        "always_abstain_accuracy": 0.7866666666666666,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.21333333333333335,
+        "threshold_accuracy": 0.584,
+        "unlabeled_share": 0.65
+      },
+      {
+        "always_abstain_accuracy": 0.82,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.18,
+        "threshold_accuracy": 0.5553333333333333,
+        "unlabeled_share": 0.7
+      },
+      {
+        "always_abstain_accuracy": 0.8496666666666667,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.15033333333333335,
+        "threshold_accuracy": 0.5316666666666666,
+        "unlabeled_share": 0.75
+      },
+      {
+        "always_abstain_accuracy": 0.8803333333333333,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.11966666666666667,
+        "threshold_accuracy": 0.511,
+        "unlabeled_share": 0.8
+      },
+      {
+        "always_abstain_accuracy": 0.9126666666666666,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.08733333333333333,
+        "threshold_accuracy": 0.48933333333333334,
+        "unlabeled_share": 0.85
+      },
+      {
+        "always_abstain_accuracy": 0.942,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.058,
+        "threshold_accuracy": 0.464,
+        "unlabeled_share": 0.9
+      },
+      {
+        "always_abstain_accuracy": 0.9746666666666667,
+        "always_abstain_beats_threshold": true,
+        "never_abstain_accuracy": 0.025333333333333333,
+        "threshold_accuracy": 0.436,
+        "unlabeled_share": 0.95
+      }
+    ],
+    "threshold": 0.5
+  },
+  "provenance": {
+    "command": "retrievalaudit abstention-flip --seed 7 --n-questions 3000 --out results/1032-abstention-flip.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T22:17:46Z",
+    "wall_s": 0.007679066
+  }
+}

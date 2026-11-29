@@ -167,3 +167,14 @@ equal to the supported share (`/sweep/supported_share`). All 19 thresholds beat
 both degenerate rows (`/sweep/n_thresholds_beating_both_degenerate`), inside the
 pre-registered 5-19 range. Synthetic fixture with Beta score distributions
 chosen by hand; it shows the sweep layout, not any real verifier.
+
+### Abstention flip under unlabeled relevant items
+
+`results/1032-abstention-flip.json` sweeps the share of truly relevant items
+left unjudged (0.0 to 0.95, 3000 synthetic questions, seed 7). A threshold
+responder at 0.5 has higher label accuracy at full labels, and always-abstain
+overtakes it first at an unlabeled share of 0.5
+(`/abstention/rank_flip_unlabeled_share`), inside the pre-registered 0.45-0.55
+range. Never-abstain stayed below the threshold responder at every grid point
+(`/abstention/never_abstain_below_threshold_everywhere`, true). Synthetic
+fixture with one relevant item per answerable question.
