@@ -151,3 +151,21 @@ fraction is reported alongside as a cost.
 
 Synthetic fixture; it shows what the stated pass-through rate implies, not any
 real model.
+
+## 2026-11-29T19:41:48Z withhold-cause proposal:867ee3c1cecc1294d9d4c25edc2559e547e3b79559bd1edf27183c6ce98af0e5
+
+Hypothesis: on a 3000-question seeded synthetic fixture (seed 7; 0.8
+answerable, retrieval hit rate 0.75, verifier rejects 0.9 of unanswerable and
+false-rejects 0.1 of retrieved supported claims), the false-withhold share of
+all withholds lies between 0.50 and 0.70, and retrieval miss is the dominant
+cause (more than half of false withholds) at false-reject rates 0.05 and 0.1,
+but verifier false reject overtakes retrieval miss at a false-reject rate of
+0.4.
+
+Metric: /false_withhold/share_of_withholds (expected 0.50-0.70, about 0.59 at
+false-reject rate 0.1; retrieval-miss share of false withholds about 0.77).
+
+Falsifier: share outside 0.50-0.70 at false-reject rate 0.1, or retrieval miss
+not dominant at 0.1, or verifier false reject not dominant at 0.4.
+
+Synthetic fixture; it shows what the stated rates imply, not any real system.

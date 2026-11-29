@@ -143,3 +143,15 @@ The false-withhold fraction moved from 0.4399
 (`/abstain/verifier_alone/false_withhold_fraction`) to 0.4027
 (`/abstain/false_withhold_fraction`). Synthetic fixture; it shows what the
 stated pass-through rate implies, not any real model.
+
+### Withhold cause
+
+`results/1002-withhold-cause.json` labels each withheld answer on a 3000-question
+synthetic fixture (seed 7) as retrieval miss, verifier false reject, or true
+unsupported. At a verifier false-reject rate of 0.1 the false-withhold share of
+withholds was 0.5802 (`/false_withhold/share_of_withholds`), inside the
+pre-registered 0.50-0.70, and retrieval miss was 0.7765 of false withholds
+(`/false_withhold/retrieval_miss_share_of_false_withholds`). In the sweep,
+verifier false reject became the dominant false-withhold cause at a rate of 0.4
+(`/false_withhold/sweep/4/dominant_false_withhold_cause`). Synthetic fixture; the
+retrieval-miss dominance follows from the stated hit rate, not from any real system.
