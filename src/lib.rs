@@ -18,6 +18,7 @@ pub mod coverage;
 pub mod ladder;
 pub mod sharedwrong;
 pub mod strictness;
+pub mod threshold_sweep;
 pub mod withhold;
 pub mod withhold_cause;
 use rand_pcg::Pcg64Mcg;

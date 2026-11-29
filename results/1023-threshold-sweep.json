@@ -1,0 +1,207 @@
+{
+  "provenance": {
+    "command": "retrievalaudit threshold-sweep --seed 7 --n-questions 3000 --out results/1023-threshold-sweep.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T21:27:04Z",
+    "wall_s": 0.001502483
+  },
+  "sweep": {
+    "always_answer": {
+      "accepted_wrong_rate": 0.38966666666666666,
+      "coverage": 1.0,
+      "false_withhold_fraction": null
+    },
+    "always_withhold": {
+      "accepted_wrong_rate": null,
+      "coverage": 0.0,
+      "false_withhold_fraction": 0.6103333333333333
+    },
+    "always_withhold_equals_supported_share": true,
+    "n_grid": 19,
+    "n_questions": 3000,
+    "n_thresholds_beating_both_degenerate": 19,
+    "rows": [
+      {
+        "accepted_wrong_rate": 0.3801624915368991,
+        "beats_both_degenerate": true,
+        "coverage": 0.9846666666666667,
+        "false_withhold_fraction": 0.0,
+        "n_accepted": 2954,
+        "n_withheld": 46,
+        "threshold": 0.05
+      },
+      {
+        "accepted_wrong_rate": 0.3588935574229692,
+        "beats_both_degenerate": true,
+        "coverage": 0.952,
+        "false_withhold_fraction": 0.0,
+        "n_accepted": 2856,
+        "n_withheld": 144,
+        "threshold": 0.1
+      },
+      {
+        "accepted_wrong_rate": 0.3300402488108306,
+        "beats_both_degenerate": true,
+        "coverage": 0.911,
+        "false_withhold_fraction": 0.0,
+        "n_accepted": 2733,
+        "n_withheld": 267,
+        "threshold": 0.15
+      },
+      {
+        "accepted_wrong_rate": 0.2939358825801468,
+        "beats_both_degenerate": true,
+        "coverage": 0.863,
+        "false_withhold_fraction": 0.0072992700729927005,
+        "n_accepted": 2589,
+        "n_withheld": 411,
+        "threshold": 0.2
+      },
+      {
+        "accepted_wrong_rate": 0.2503087690407575,
+        "beats_both_degenerate": true,
+        "coverage": 0.8096666666666666,
+        "false_withhold_fraction": 0.017513134851138354,
+        "n_accepted": 2429,
+        "n_withheld": 571,
+        "threshold": 0.25
+      },
+      {
+        "accepted_wrong_rate": 0.21176470588235294,
+        "beats_both_degenerate": true,
+        "coverage": 0.765,
+        "false_withhold_fraction": 0.031205673758865248,
+        "n_accepted": 2295,
+        "n_withheld": 705,
+        "threshold": 0.3
+      },
+      {
+        "accepted_wrong_rate": 0.16331305568554047,
+        "beats_both_degenerate": true,
+        "coverage": 0.7123333333333334,
+        "false_withhold_fraction": 0.04982618771726535,
+        "n_accepted": 2137,
+        "n_withheld": 863,
+        "threshold": 0.35
+      },
+      {
+        "accepted_wrong_rate": 0.12174348697394789,
+        "beats_both_degenerate": true,
+        "coverage": 0.6653333333333333,
+        "false_withhold_fraction": 0.07768924302788845,
+        "n_accepted": 1996,
+        "n_withheld": 1004,
+        "threshold": 0.4
+      },
+      {
+        "accepted_wrong_rate": 0.09211927582534611,
+        "beats_both_degenerate": true,
+        "coverage": 0.626,
+        "false_withhold_fraction": 0.11229946524064172,
+        "n_accepted": 1878,
+        "n_withheld": 1122,
+        "threshold": 0.45
+      },
+      {
+        "accepted_wrong_rate": 0.06872852233676977,
+        "beats_both_degenerate": true,
+        "coverage": 0.582,
+        "false_withhold_fraction": 0.1634768740031898,
+        "n_accepted": 1746,
+        "n_withheld": 1254,
+        "threshold": 0.5
+      },
+      {
+        "accepted_wrong_rate": 0.05086848635235732,
+        "beats_both_degenerate": true,
+        "coverage": 0.5373333333333333,
+        "false_withhold_fraction": 0.21685878962536023,
+        "n_accepted": 1612,
+        "n_withheld": 1388,
+        "threshold": 0.55
+      },
+      {
+        "accepted_wrong_rate": 0.02685512367491166,
+        "beats_both_degenerate": true,
+        "coverage": 0.4716666666666667,
+        "false_withhold_fraction": 0.2864353312302839,
+        "n_accepted": 1415,
+        "n_withheld": 1585,
+        "threshold": 0.6
+      },
+      {
+        "accepted_wrong_rate": 0.01699029126213592,
+        "beats_both_degenerate": true,
+        "coverage": 0.412,
+        "false_withhold_fraction": 0.3492063492063492,
+        "n_accepted": 1236,
+        "n_withheld": 1764,
+        "threshold": 0.65
+      },
+      {
+        "accepted_wrong_rate": 0.011472275334608031,
+        "beats_both_degenerate": true,
+        "coverage": 0.3486666666666667,
+        "false_withhold_fraction": 0.4078812691914023,
+        "n_accepted": 1046,
+        "n_withheld": 1954,
+        "threshold": 0.7
+      },
+      {
+        "accepted_wrong_rate": 0.008403361344537815,
+        "beats_both_degenerate": true,
+        "coverage": 0.2776666666666667,
+        "false_withhold_fraction": 0.46377480387632675,
+        "n_accepted": 833,
+        "n_withheld": 2167,
+        "threshold": 0.75
+      },
+      {
+        "accepted_wrong_rate": 0.008169934640522876,
+        "beats_both_degenerate": true,
+        "coverage": 0.204,
+        "false_withhold_fraction": 0.5125628140703518,
+        "n_accepted": 612,
+        "n_withheld": 2388,
+        "threshold": 0.8
+      },
+      {
+        "accepted_wrong_rate": 0.004901960784313725,
+        "beats_both_degenerate": true,
+        "coverage": 0.136,
+        "false_withhold_fraction": 0.5497685185185185,
+        "n_accepted": 408,
+        "n_withheld": 2592,
+        "threshold": 0.85
+      },
+      {
+        "accepted_wrong_rate": 0.0,
+        "beats_both_degenerate": true,
+        "coverage": 0.069,
+        "false_withhold_fraction": 0.581453634085213,
+        "n_accepted": 207,
+        "n_withheld": 2793,
+        "threshold": 0.9
+      },
+      {
+        "accepted_wrong_rate": 0.0,
+        "beats_both_degenerate": true,
+        "coverage": 0.019333333333333334,
+        "false_withhold_fraction": 0.6026512576478587,
+        "n_accepted": 58,
+        "n_withheld": 2942,
+        "threshold": 0.95
+      }
+    ],
+    "supported_share": 0.6103333333333333
+  }
+}

@@ -169,3 +169,23 @@ Falsifier: share outside 0.50-0.70 at false-reject rate 0.1, or retrieval miss
 not dominant at 0.1, or verifier false reject not dominant at 0.4.
 
 Synthetic fixture; it shows what the stated rates imply, not any real system.
+
+## 2026-11-29T21:27:00Z threshold-sweep proposal:e8cfa526921800468c73470ed5e3af715dff96a9dd2a6e4bb60d59993ec58579
+
+Hypothesis: on a 3000-question seeded synthetic fixture (seed 7; 40% of
+answers unsupported; verifier score Beta(5,2) for supported and Beta(2,5) for
+unsupported answers), a verifier threshold sweep from 0.05 to 0.95 in steps of
+0.05 (19 thresholds; accept iff score >= threshold) has at least 5 and at most
+19 thresholds whose accepted-wrong rate (unsupported share of accepted answers)
+is below the always-answer row's AND whose false-withhold fraction (supported
+share of withheld answers) is below the always-withhold row's. The
+always-withhold row's false-withhold fraction equals the fixture's supported
+share.
+
+Metric: /sweep/n_thresholds_beating_both_degenerate (expected integer in 5-19).
+
+Falsifier: fewer than 5 thresholds beat both degenerate rows, or the
+always-withhold false-withhold fraction differs from the supported share.
+
+Synthetic fixture; it shows what the stated score distributions imply, not any
+real verifier.

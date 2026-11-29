@@ -155,3 +155,15 @@ pre-registered 0.50-0.70, and retrieval miss was 0.7765 of false withholds
 verifier false reject became the dominant false-withhold cause at a rate of 0.4
 (`/false_withhold/sweep/4/dominant_false_withhold_cause`). Synthetic fixture; the
 retrieval-miss dominance follows from the stated hit rate, not from any real system.
+
+### Threshold sweep beside degenerate rows
+
+`results/1023-threshold-sweep.json` sweeps a verifier threshold over 19 grid
+points (0.05 to 0.95) on a synthetic fixture (3000 questions, seed 7). The
+always-answer row's accepted-wrong rate is 0.3897
+(`/sweep/always_answer/accepted_wrong_rate`) and the always-withhold row's
+false-withhold fraction is 0.6103 (`/sweep/always_withhold/false_withhold_fraction`),
+equal to the supported share (`/sweep/supported_share`). All 19 thresholds beat
+both degenerate rows (`/sweep/n_thresholds_beating_both_degenerate`), inside the
+pre-registered 5-19 range. Synthetic fixture with Beta score distributions
+chosen by hand; it shows the sweep layout, not any real verifier.
