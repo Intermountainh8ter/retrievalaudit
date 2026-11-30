@@ -61,6 +61,18 @@ negation-guard rung accepted 0.4975
 the pre-registered expectation failed: its `not` count over the whole passage
 rejects the negation-type mixes. Synthetic fixture.
 
+### Paraphrase sweep
+
+`results/1104-paraphrase-sweep.json` replaces each token of a supported 8-token
+cited span with a synonym at probability p (2000 synthetic claims per p, seed 7)
+and checks it with the 0.8 token-overlap verifier. The false-withhold rate at
+p = 0.25 was 0.624 (`/paraphrase_sweep/false_withhold_rate_at_p_0_25`), inside
+the pre-registered 0.55-0.72 range; it was 0.0 at p = 0.0
+(`/paraphrase_sweep/false_withhold_rate_at_p_0_00`), the sweep was monotone
+(`/paraphrase_sweep/monotone_nondecreasing`), and the first grid p above 0.5 was
+0.25 (`/paraphrase_sweep/first_grid_p_above_0_5`). Synthetic fixture; the
+independent-replacement model is an assumption, not a measured paraphrase rate.
+
 ### Withhold under a conformal budget
 
 `results/700-withhold-conformal.json` simulates a verifier that sees missing

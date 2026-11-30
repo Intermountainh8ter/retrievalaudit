@@ -225,3 +225,20 @@ false-withhold rate above 0.0, or negation false-accept rate below 1.0.
 
 Synthetic fixture; it shows what the stated assumptions imply, not any real
 verifier.
+
+## 2026-11-30T04:43:41Z paraphrase-sweep proposal:804fc0e1e64a32247831ea4133b25c4fab4e7234ebb3d36844dd00c0807d5344
+
+Hypothesis: on 2000 seeded synthetic 8-token claims (seed 7) whose cited span
+has each token independently replaced by a synonym with probability p, the 0.8
+token-overlap single-passage verifier (accepts when at least 7 of 8 tokens
+match) withholds a supported claim at rate P(Binomial(8,p) >= 2). At p = 0.25
+the false-withhold rate lies between 0.55 and 0.72 (analytic 0.633), at p = 0.0
+it is 0.0, and the rate crosses 0.5 between p = 0.20 and p = 0.25 on a 0.05 grid.
+
+Metric: /paraphrase_sweep/false_withhold_rate_at_p_0_25 (expected 0.55-0.72).
+
+Falsifier: false-withhold rate at p = 0.25 outside 0.55-0.72, nonzero at p = 0.0,
+or a decrease anywhere along the p grid.
+
+Synthetic fixture; it shows what the stated assumptions imply, not any real
+verifier.

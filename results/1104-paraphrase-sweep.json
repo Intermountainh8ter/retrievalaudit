@@ -1,0 +1,104 @@
+{
+  "paraphrase_sweep": {
+    "by_p": {
+      "p_0_00": {
+        "analytic": 0.0,
+        "false_withhold_rate": 0.0,
+        "n": 2000,
+        "n_withheld": 0,
+        "p": 0.0
+      },
+      "p_0_05": {
+        "analytic": 0.05724465027343756,
+        "false_withhold_rate": 0.0575,
+        "n": 2000,
+        "n_withheld": 115,
+        "p": 0.05
+      },
+      "p_0_10": {
+        "analytic": 0.18689526999999967,
+        "false_withhold_rate": 0.1955,
+        "n": 2000,
+        "n_withheld": 391,
+        "p": 0.1
+      },
+      "p_0_15": {
+        "analytic": 0.34281696902343783,
+        "false_withhold_rate": 0.3445,
+        "n": 2000,
+        "n_withheld": 689,
+        "p": 0.15
+      },
+      "p_0_20": {
+        "analytic": 0.49668351999999955,
+        "false_withhold_rate": 0.493,
+        "n": 2000,
+        "n_withheld": 986,
+        "p": 0.2
+      },
+      "p_0_25": {
+        "analytic": 0.6329193115234375,
+        "false_withhold_rate": 0.624,
+        "n": 2000,
+        "n_withheld": 1248,
+        "p": 0.25
+      },
+      "p_0_30": {
+        "analytic": 0.7447016700000002,
+        "false_withhold_rate": 0.7545,
+        "n": 2000,
+        "n_withheld": 1509,
+        "p": 0.3
+      },
+      "p_0_35": {
+        "analytic": 0.8308731377734375,
+        "false_withhold_rate": 0.837,
+        "n": 2000,
+        "n_withheld": 1674,
+        "p": 0.35
+      },
+      "p_0_40": {
+        "analytic": 0.89362432,
+        "false_withhold_rate": 0.902,
+        "n": 2000,
+        "n_withheld": 1804,
+        "p": 0.4
+      },
+      "p_0_45": {
+        "analytic": 0.9368189377734374,
+        "false_withhold_rate": 0.939,
+        "n": 2000,
+        "n_withheld": 1878,
+        "p": 0.45
+      },
+      "p_0_50": {
+        "analytic": 0.96484375,
+        "false_withhold_rate": 0.9605,
+        "n": 2000,
+        "n_withheld": 1921,
+        "p": 0.5
+      }
+    },
+    "claim_tokens": 8,
+    "false_withhold_rate_at_p_0_00": 0.0,
+    "false_withhold_rate_at_p_0_25": 0.624,
+    "first_grid_p_above_0_5": 0.25,
+    "min_match_tokens": 7,
+    "monotone_nondecreasing": true
+  },
+  "provenance": {
+    "command": "retrievalaudit paraphrase-sweep --seed 7 --n 2000 --out results/1104-paraphrase-sweep.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T04:43:47Z",
+    "wall_s": 0.000709113
+  }
+}
