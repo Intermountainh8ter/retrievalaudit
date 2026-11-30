@@ -178,3 +178,15 @@ overtakes it first at an unlabeled share of 0.5
 range. Never-abstain stayed below the threshold responder at every grid point
 (`/abstention/never_abstain_below_threshold_everywhere`, true). Synthetic
 fixture with one relevant item per answerable question.
+
+### Support forms
+
+`results/1088-support-forms.json` scores a single-passage token-overlap verifier
+at 0.8 on 400 seeded synthetic 8-token claims per support form (seed 7). It
+withheld split-support claims at 0.7425
+(`/false_withhold_rate/by_class/split_support`), inside the pre-registered
+0.60-0.85 range; exact quote (`.../exact_quote`) and numeric reformatting
+(`.../numeric_reformat`) were withheld at 0.0, paraphrase at 0.66
+(`.../paraphrase`). Its false-accept rate on negation-form unsupported claims
+was 1.0 (`/false_accept_rate/by_class/negation`). Synthetic fixture; the rates
+follow from the construction, not from any real verifier.

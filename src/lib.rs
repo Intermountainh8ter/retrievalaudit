@@ -19,6 +19,7 @@ pub mod ladder;
 pub mod abstention_flip;
 pub mod sharedwrong;
 pub mod strictness;
+pub mod supportforms;
 pub mod threshold_sweep;
 pub mod withhold;
 pub mod withhold_cause;

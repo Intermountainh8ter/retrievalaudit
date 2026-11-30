@@ -208,3 +208,20 @@ accuracy at or above the threshold responder at any grid point.
 
 Synthetic fixture; it shows what the stated assumptions imply, not any real
 judgment set.
+
+## 2026-11-30T03:17:39Z support-forms proposal:1e535858289c43d12f43a38c4bdb86ea6378eb1cac8b383fb8e845ee36878897
+
+Hypothesis: on 400 seeded synthetic claims of 8 tokens per support form
+(seed 7), a single-passage token-overlap verifier at 0.8 withholds exact-quote
+support 0.0 of the time, but withholds split-support claims (claim tokens
+divided at a uniformly random point 1..7 between two passages, each checked
+alone) at a rate between 0.60 and 0.85 (analytic 5/7), while its false-accept
+rate on negation-form unsupported claims is 1.0.
+
+Metric: /false_withhold_rate/by_class/split_support (expected 0.60-0.85).
+
+Falsifier: split-support false-withhold rate outside 0.60-0.85, exact-quote
+false-withhold rate above 0.0, or negation false-accept rate below 1.0.
+
+Synthetic fixture; it shows what the stated assumptions imply, not any real
+verifier.
