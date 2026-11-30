@@ -242,3 +242,21 @@ or a decrease anywhere along the p grid.
 
 Synthetic fixture; it shows what the stated assumptions imply, not any real
 verifier.
+
+## 2026-11-30T05:52:46Z chunk-support proposal:150648998dded6bb684bf3892ae2c4a2bf54cb71d4dfb650b3b68d0ea466dffa
+
+Hypothesis: on 2000 seeded synthetic claims (seed 7), each with an 8-token
+supported span at a uniformly random offset in a 2048-token document, a
+single-chunk support check (span must lie whole inside one chunk) finds support
+for non-overlapping 64-token chunks at rate (64-7)/64 = 0.891; the rate is
+non-decreasing in chunk size at fixed overlap (grid 32, 64, 128, 256 tokens;
+overlap 0, 25, 50 percent), and 25 percent overlap lifts the 64-token rate to 1.0.
+
+Metric: /citation_support/chunk_64_overlap_0/supported_rate (expected 0.86-0.92).
+
+Falsifier: supported rate at chunk 64, overlap 0 outside 0.86-0.92, a decrease
+in supported rate as chunk size grows at fixed overlap, or an overlap-25 rate at
+chunk 64 below 1.0.
+
+Synthetic fixture; it shows what the stated geometry implies, not any real
+index or verifier.

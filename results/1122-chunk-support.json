@@ -1,0 +1,142 @@
+{
+  "citation_support": {
+    "chunk_128_overlap_0": {
+      "analytic": 0.9453125,
+      "chunk_tokens": 128,
+      "n": 2000,
+      "n_supported": 1899,
+      "overlap_pct": 0,
+      "stride": 128,
+      "supported_rate": 0.9495,
+      "withheld_rate": 0.05049999999999999
+    },
+    "chunk_128_overlap_25": {
+      "analytic": null,
+      "chunk_tokens": 128,
+      "n": 2000,
+      "n_supported": 2000,
+      "overlap_pct": 25,
+      "stride": 96,
+      "supported_rate": 1.0,
+      "withheld_rate": 0.0
+    },
+    "chunk_128_overlap_50": {
+      "analytic": null,
+      "chunk_tokens": 128,
+      "n": 2000,
+      "n_supported": 2000,
+      "overlap_pct": 50,
+      "stride": 64,
+      "supported_rate": 1.0,
+      "withheld_rate": 0.0
+    },
+    "chunk_256_overlap_0": {
+      "analytic": 0.97265625,
+      "chunk_tokens": 256,
+      "n": 2000,
+      "n_supported": 1957,
+      "overlap_pct": 0,
+      "stride": 256,
+      "supported_rate": 0.9785,
+      "withheld_rate": 0.021499999999999964
+    },
+    "chunk_256_overlap_25": {
+      "analytic": null,
+      "chunk_tokens": 256,
+      "n": 2000,
+      "n_supported": 2000,
+      "overlap_pct": 25,
+      "stride": 192,
+      "supported_rate": 1.0,
+      "withheld_rate": 0.0
+    },
+    "chunk_256_overlap_50": {
+      "analytic": null,
+      "chunk_tokens": 256,
+      "n": 2000,
+      "n_supported": 2000,
+      "overlap_pct": 50,
+      "stride": 128,
+      "supported_rate": 1.0,
+      "withheld_rate": 0.0
+    },
+    "chunk_32_overlap_0": {
+      "analytic": 0.78125,
+      "chunk_tokens": 32,
+      "n": 2000,
+      "n_supported": 1598,
+      "overlap_pct": 0,
+      "stride": 32,
+      "supported_rate": 0.799,
+      "withheld_rate": 0.20099999999999996
+    },
+    "chunk_32_overlap_25": {
+      "analytic": null,
+      "chunk_tokens": 32,
+      "n": 2000,
+      "n_supported": 2000,
+      "overlap_pct": 25,
+      "stride": 24,
+      "supported_rate": 1.0,
+      "withheld_rate": 0.0
+    },
+    "chunk_32_overlap_50": {
+      "analytic": null,
+      "chunk_tokens": 32,
+      "n": 2000,
+      "n_supported": 2000,
+      "overlap_pct": 50,
+      "stride": 16,
+      "supported_rate": 1.0,
+      "withheld_rate": 0.0
+    },
+    "chunk_64_overlap_0": {
+      "analytic": 0.890625,
+      "chunk_tokens": 64,
+      "n": 2000,
+      "n_supported": 1795,
+      "overlap_pct": 0,
+      "stride": 64,
+      "supported_rate": 0.8975,
+      "withheld_rate": 0.10250000000000004
+    },
+    "chunk_64_overlap_25": {
+      "analytic": null,
+      "chunk_tokens": 64,
+      "n": 2000,
+      "n_supported": 2000,
+      "overlap_pct": 25,
+      "stride": 48,
+      "supported_rate": 1.0,
+      "withheld_rate": 0.0
+    },
+    "chunk_64_overlap_50": {
+      "analytic": null,
+      "chunk_tokens": 64,
+      "n": 2000,
+      "n_supported": 2000,
+      "overlap_pct": 50,
+      "stride": 32,
+      "supported_rate": 1.0,
+      "withheld_rate": 0.0
+    },
+    "doc_tokens": 2048,
+    "monotone_in_chunk_size": true,
+    "span_tokens": 8
+  },
+  "provenance": {
+    "command": "retrievalaudit chunk-support --seed 7 --n 2000 --out results/1122-chunk-support.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T05:52:56Z",
+    "wall_s": 0.0004819
+  }
+}

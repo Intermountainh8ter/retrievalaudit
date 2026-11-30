@@ -110,6 +110,19 @@ rejections of supported claims supplied 0.8239 of the rise
 0.50-0.95 range. Synthetic score distributions chosen by hand; this shows what
 they imply, not a real verifier.
 
+### Chunk support
+
+`results/1122-chunk-support.json` places an 8-token supported span at a random
+offset in a synthetic 2048-token document (2000 claims, seed 7) and counts it
+supported only if it sits whole inside one chunk. At 64-token chunks with no
+overlap the supported rate was 0.8975
+(`/citation_support/chunk_64_overlap_0/supported_rate`), inside the
+pre-registered 0.86-0.92 range (analytic 0.890625,
+`/citation_support/chunk_64_overlap_0/analytic`); 25% overlap gave 1.0
+(`/citation_support/chunk_64_overlap_25/supported_rate`), and the rate never
+fell as chunk size grew (`/citation_support/monotone_in_chunk_size`, true).
+Synthetic geometry only; it says nothing about real indexes or verifiers.
+
 ## What is openly deferred (§9)
 
 - No live retriever / generator drivers. The scaffold scores
