@@ -73,6 +73,17 @@ the pre-registered 0.55-0.72 range; it was 0.0 at p = 0.0
 0.25 (`/paraphrase_sweep/first_grid_p_above_0_5`). Synthetic fixture; the
 independent-replacement model is an assumption, not a measured paraphrase rate.
 
+### Pinpoint corruption
+
+`results/1598-pinpoint-corruption.json` moves the cited sentence index of correct
+citations by a seeded offset of 1 to 5 sentences (2000 synthetic citations, seed 7).
+A verifier accepting the cited sentence plus or minus 1 sentence rejected 0.78 of them
+(`/pinpoint_corruption/window_1/detection_rate`), inside the pre-registered 0.76-0.84
+range; plus or minus 2 rejected 0.601 (`/pinpoint_corruption/window_2/detection_rate`),
+the exact-pinpoint rung 1.0 and the document-level verifier 0.0
+(`/pinpoint_corruption/document_level/detection_rate`). Detection was monotone in window
+width. Synthetic fixture; the offset distribution is an assumption, not a measured rate.
+
 ### Withhold under a conformal budget
 
 `results/700-withhold-conformal.json` simulates a verifier that sees missing

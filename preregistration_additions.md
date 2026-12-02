@@ -294,3 +294,19 @@ Metric: /ranking/exact_span_gap_b_minus_a (expected 0.4-0.6; overlap_0_8 gap neg
 Falsifier: exact-span B-minus-A gap below 0.4, or the 0.8 overlap gap is not negative.
 
 Synthetic fixture; the system mixes are assumptions, not measured RAG systems.
+
+## 2026-12-02T13:42:51Z pinpoint-corruption proposal:c266b86c3c0b1635e09ebd96c17f51bc5b1b95a738937de7461fddbc389800b7
+
+Hypothesis: on a synthetic fixture (2000 citations, seed 7, 20-sentence documents, claim
+equal to the cited sentence, cited index 10, corrupted offset uniform on 1..5 with random
+sign, all sentences distinct), a verifier accepting the cited sentence plus or minus 1
+sentence rejects 0.8 of corrupted pinpoints, a plus or minus 2 window rejects 0.6, a
+document-level verifier rejects 0.0 and an exact-pinpoint verifier rejects 1.0, so detection
+falls monotonically as the tolerance window widens.
+
+Metric: /pinpoint_corruption/window_1/detection_rate (expected about 0.80, range 0.76-0.84).
+
+Falsifier: window_1 detection outside 0.76-0.84, a non-monotone ordering across windows
+0, 1, 2 and document-level, or document-level detection above 0.0.
+
+Synthetic fixture; the offset distribution is an assumption, not a measured corruption rate.

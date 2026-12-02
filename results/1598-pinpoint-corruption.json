@@ -1,0 +1,40 @@
+{
+  "pinpoint_corruption": {
+    "always_accept": {
+      "detection_rate": 0.0
+    },
+    "document_level": {
+      "detection_rate": 0.0,
+      "rejected": 0
+    },
+    "monotone_nonincreasing": true,
+    "n_citations": 2000,
+    "window_0": {
+      "detection_rate": 1.0,
+      "rejected": 2000
+    },
+    "window_1": {
+      "detection_rate": 0.78,
+      "rejected": 1560
+    },
+    "window_2": {
+      "detection_rate": 0.601,
+      "rejected": 1202
+    }
+  },
+  "provenance": {
+    "command": "retrievalaudit pinpoint --seed 7 --n 2000 --out results/1598-pinpoint-corruption.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-02T13:42:57Z",
+    "wall_s": 0.00405903
+  }
+}

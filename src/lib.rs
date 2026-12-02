@@ -18,6 +18,7 @@ pub mod chunksupport;
 pub mod coverage;
 pub mod ladder;
 pub mod paraphrase;
+pub mod pinpoint;
 pub mod abstention_flip;
 pub mod sharedwrong;
 pub mod strictness;
