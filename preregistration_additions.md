@@ -279,3 +279,18 @@ agreement of 0.85 or more.
 
 Synthetic fixture; the per-position weights stand in for idf and are an
 assumption, not a measured corpus statistic.
+
+## 2026-12-02T10:32:39Z system-rank proposal:e815fa18a778e598fc2f5f694969cba7583552d8ac44238a94c48adf5f78f2d5
+
+Hypothesis: on the supportforms fixture (seed 7, 3000 claims per system), system A
+(70% exact quote, 30% negation; true unsupported share 0.30) and system B (20% exact
+quote, 60% paraphrase, 20% negation; true unsupported share 0.20) are ordered A better
+than B by the exact-span verifier (B minus A unsupported rate at least 0.4) but B better
+than A by the 0.8 token-overlap verifier (negative gap), so verifier choice alone
+reverses which system looks more citation-faithful, while the true ordering is B better.
+
+Metric: /ranking/exact_span_gap_b_minus_a (expected 0.4-0.6; overlap_0_8 gap negative).
+
+Falsifier: exact-span B-minus-A gap below 0.4, or the 0.8 overlap gap is not negative.
+
+Synthetic fixture; the system mixes are assumptions, not measured RAG systems.

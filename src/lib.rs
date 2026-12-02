@@ -21,6 +21,7 @@ pub mod paraphrase;
 pub mod abstention_flip;
 pub mod sharedwrong;
 pub mod strictness;
+pub mod systemrank;
 pub mod supportforms;
 pub mod threshold_sweep;
 pub mod verifierspread;

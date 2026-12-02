@@ -229,3 +229,16 @@ Exact-vs-overlap agreement on the unsupported label was 0.678
 (`/agreement_on_unsupported_label/exact_vs_overlap`). The weights stand in for
 idf and the fixture is synthetic; it shows the family effect by construction,
 not any real verifier's rate.
+
+### System ranking across verifier families
+
+`results/1567-system-rank.json` scores two synthetic systems (A: 70% exact quote,
+30% negation; B: 20% exact quote, 60% paraphrase, 20% negation; 3000 claims each,
+seed 7) with the three verifier families. The exact-span B-minus-A unsupported gap
+was 0.6 (`/ranking/exact_span_gap_b_minus_a`), at the edge of the pre-registered
+0.4-0.6 range, but the pre-registered ordering flip failed: the 0.8 overlap gap was
+0.39266666666666666 (`/ranking/overlap_0_8_gap_b_minus_a`), not negative, and the weighted
+gap was 0.313 (`/ranking/weighted_overlap_0_8_gap_b_minus_a`). All three families
+ordered A better than B (`/ranking/families_disagreeing_with_truth` = 3) while the true gap was
+-0.09999999999999998 (`/ranking/true_gap_b_minus_a`): the negation items quote the claim verbatim,
+so every verifier accepts them. Synthetic fixture; the mixes are assumptions.

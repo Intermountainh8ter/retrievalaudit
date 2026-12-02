@@ -32,7 +32,7 @@ fn weighted(it: &Item) -> bool {
 }
 
 /// True when the verifier accepts (finds support).
-fn accepts(family: usize, it: &Item) -> bool {
+pub fn accepts(family: usize, it: &Item) -> bool {
     match family {
         0 => exact_span(it),
         1 => it.passages.iter().any(|p| overlap(&it.claim, p) >= THRESHOLD),
