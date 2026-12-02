@@ -215,3 +215,17 @@ withheld split-support claims at 0.7425
 (`.../paraphrase`). Its false-accept rate on negation-form unsupported claims
 was 1.0 (`/false_accept_rate/by_class/negation`). Synthetic fixture; the rates
 follow from the construction, not from any real verifier.
+
+### Verifier-family spread
+
+`results/1561-verifier-spread.json` runs three verifier families over one fixed
+synthetic claim set (3000 claims, five support forms in equal shares, seed 7).
+The measured unsupported rate was 0.6 for exact span
+(`/rates/exact_span_unsupported`), 0.278 for 0.8 token overlap
+(`/rates/overlap_0_8_unsupported`) and 0.2723 for weighted overlap
+(`/rates/weighted_overlap_0_8_unsupported`); the spread was 0.3277
+(`/rates/unsupported_spread`), inside the pre-registered 0.20-0.80 range.
+Exact-vs-overlap agreement on the unsupported label was 0.678
+(`/agreement_on_unsupported_label/exact_vs_overlap`). The weights stand in for
+idf and the fixture is synthetic; it shows the family effect by construction,
+not any real verifier's rate.

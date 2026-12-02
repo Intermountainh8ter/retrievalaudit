@@ -23,6 +23,7 @@ pub mod sharedwrong;
 pub mod strictness;
 pub mod supportforms;
 pub mod threshold_sweep;
+pub mod verifierspread;
 pub mod withhold;
 pub mod withhold_cause;
 use rand_pcg::Pcg64Mcg;

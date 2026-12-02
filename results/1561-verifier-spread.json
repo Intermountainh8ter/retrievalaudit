@@ -1,0 +1,53 @@
+{
+  "agreement_on_unsupported_label": {
+    "exact_vs_overlap": 0.678,
+    "exact_vs_weighted": 0.6723333333333333,
+    "overlap_vs_weighted": 0.8803333333333333
+  },
+  "fixture": {
+    "classes": [
+      "exact_quote",
+      "paraphrase",
+      "numeric_reformat",
+      "split_support",
+      "negation"
+    ],
+    "n_claims": 3000,
+    "seed": 7,
+    "threshold": 0.8,
+    "true_unsupported_share": 0.2,
+    "weights": [
+      1.0,
+      1.0,
+      2.0,
+      1.0,
+      3.0,
+      1.0,
+      2.0,
+      4.0
+    ]
+  },
+  "note": "same claims for every family; true unsupported share is the negation class only",
+  "provenance": {
+    "command": "retrievalaudit verifier-spread --seed 7 --n 3000 --out results/1561-verifier-spread.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-02T10:09:16Z",
+    "wall_s": 0.019839898
+  },
+  "rates": {
+    "exact_minus_most_lenient_other": 0.32766666666666666,
+    "exact_span_unsupported": 0.6,
+    "overlap_0_8_unsupported": 0.278,
+    "unsupported_spread": 0.32766666666666666,
+    "weighted_overlap_0_8_unsupported": 0.2723333333333333
+  }
+}

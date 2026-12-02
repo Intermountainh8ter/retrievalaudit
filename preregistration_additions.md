@@ -260,3 +260,22 @@ chunk 64 below 1.0.
 
 Synthetic fixture; it shows what the stated geometry implies, not any real
 index or verifier.
+
+## 2026-12-02T10:09:10Z verifier-spread proposal:1c3bf4b7015afbfe8bdc0c0d03b30556580b94c269eab30beb85abc17588f5e8
+
+Hypothesis: on one fixed synthetic claim set with equal shares of exact-quote,
+paraphrase, numeric-reformat, split-support and negation items (seed 7, 3000
+claims), the measured unsupported rate differs by at least 0.20 between the
+strictest verifier (exact span) and the most lenient of the other two families
+(0.8 token overlap, idf-weighted overlap at 0.8), and pairwise agreement on the
+unsupported label between the exact-span and overlap verifiers is below 0.85.
+This differs from shipped 728 (one family, threshold sweep): the spread comes
+from changing verifier family on identical claims.
+
+Metric: /rates/unsupported_spread (expected 0.20-0.80).
+
+Falsifier: a spread below 0.20 across the three families, or exact-vs-overlap
+agreement of 0.85 or more.
+
+Synthetic fixture; the per-position weights stand in for idf and are an
+assumption, not a measured corpus statistic.

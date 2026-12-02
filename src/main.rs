@@ -137,6 +137,15 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Model-free verifier-family spread on one fixed support-form claim set.
+    VerifierSpread {
+        #[arg(long, default_value_t = 7)]
+        seed: u64,
+        #[arg(long, default_value_t = 3000)]
+        n: usize,
+        #[arg(long)]
+        out: PathBuf,
+    },
     /// Model-free paraphrase sweep: false-withhold rate of the overlap verifier as synonym replacement grows.
     ParaphraseSweep {
         #[arg(long, default_value_t = 7)]
@@ -272,6 +281,25 @@ fn main() -> anyhow::Result<()> {
                 "started_at": utc_iso(started),
                 "seeds": [seed],
                 "command": format!("retrievalaudit supportforms --seed {seed} --n {n} --out {}", out.display()),
+                "hardware": "cpu",
+                "wall_s": t0.elapsed().as_secs_f64(),
+                "data_sources": [{"url": "synthetic: generated in-crate from seed, no external data", "license": "MIT"}],
+            });
+            if let Some(d) = out.parent() {
+                std::fs::create_dir_all(d)?;
+            }
+            std::fs::write(&out, serde_json::to_string_pretty(&doc)? + "\n")?;
+        }
+        Cmd::VerifierSpread { seed, n, out } => {
+            let t0 = std::time::Instant::now();
+            let started = std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)?
+                .as_secs();
+            let mut doc = retrievalaudit::verifierspread::run_verifierspread(seed, n);
+            doc["provenance"] = serde_json::json!({
+                "started_at": utc_iso(started),
+                "seeds": [seed],
+                "command": format!("retrievalaudit verifier-spread --seed {seed} --n {n} --out {}", out.display()),
                 "hardware": "cpu",
                 "wall_s": t0.elapsed().as_secs_f64(),
                 "data_sources": [{"url": "synthetic: generated in-crate from seed, no external data", "license": "MIT"}],
