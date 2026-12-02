@@ -253,3 +253,17 @@ gap was 0.313 (`/ranking/weighted_overlap_0_8_gap_b_minus_a`). All three familie
 ordered A better than B (`/ranking/families_disagreeing_with_truth` = 3) while the true gap was
 -0.09999999999999998 (`/ranking/true_gap_b_minus_a`): the negation items quote the claim verbatim,
 so every verifier accepts them. Synthetic fixture; the mixes are assumptions.
+
+### Citation faithfulness
+
+`results/1604-citation-faithfulness.json` scores 2000 synthetic citations (seed 7; equal
+thirds true-source, entailing distractor retaining each of 8 claim tokens with probability
+0.9, and irrelevant) with a 0.8 token-overlap correctness check. It accepted 1.0 of
+true-source citations (`/citations/true_source_accept_rate`), 0.8335832083958021 of
+distractors (`/citations/distractor_accept_rate`) and 0.0 of irrelevant ones
+(`/citations/irrelevant_accept_rate`), so the share of accepted citations that are
+unfaithful by construction was 0.45461978740801307
+(`/citations/correct_but_unfaithful_share`), inside the pre-registered 0.40-0.50 range;
+a mark-everything-correct baseline gives 0.6665
+(`/citations/mark_all_correct_unfaithful_share`). Synthetic fixture; the retention
+probability is an assumption, not a measured rate.

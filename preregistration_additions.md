@@ -310,3 +310,18 @@ Falsifier: window_1 detection outside 0.76-0.84, a non-monotone ordering across 
 0, 1, 2 and document-level, or document-level detection above 0.0.
 
 Synthetic fixture; the offset distribution is an assumption, not a measured corruption rate.
+
+## 2026-12-02T14:07:17Z citation-faithfulness proposal:7b3059ec7595e07e8b4354dcbf769866e179bd5579589997801fc793e6425159
+
+Hypothesis: on 2000 seeded synthetic citations (equal thirds true-source, entailing
+distractor retaining each of 8 claim tokens with probability 0.9, irrelevant), a 0.8
+token-overlap correctness check accepts all true-source citations and about 0.81 of
+distractors, so the share of accepted citations that are unfaithful by construction is
+about 0.45, while a mark-everything-correct baseline has 0.667.
+
+Metric: /citations/correct_but_unfaithful_share (expected 0.40-0.50, analytic 0.448).
+
+Falsifier: the measured share falls outside 0.40-0.50, or the check accepts fewer than
+0.95 of true-source citations.
+
+Synthetic fixture; the retention probability is an assumption, not a measured rate.

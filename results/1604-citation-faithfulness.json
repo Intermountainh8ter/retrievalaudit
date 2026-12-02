@@ -1,0 +1,26 @@
+{
+  "citations": {
+    "accepted": 1223,
+    "correct_but_unfaithful_share": 0.45461978740801307,
+    "distractor_accept_rate": 0.8335832083958021,
+    "irrelevant_accept_rate": 0.0,
+    "mark_all_correct_unfaithful_share": 0.6665,
+    "n_citations": 2000,
+    "true_source_accept_rate": 1.0
+  },
+  "provenance": {
+    "command": "retrievalaudit citefaith --seed 7 --n 2000 --out results/1604-citation-faithfulness.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-02T14:07:20Z",
+    "wall_s": 0.018141089
+  }
+}

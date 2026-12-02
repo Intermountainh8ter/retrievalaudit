@@ -15,6 +15,7 @@
 use rand::SeedableRng;
 pub mod abstain;
 pub mod chunksupport;
+pub mod citefaith;
 pub mod coverage;
 pub mod ladder;
 pub mod paraphrase;
