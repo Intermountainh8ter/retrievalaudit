@@ -1,0 +1,86 @@
+{
+  "audit_size_sim": {
+    "grid": [
+      {
+        "audit_recall": 0.95,
+        "clopper_pearson_lower": 0.7512672372279723,
+        "clopper_pearson_upper": 0.9987349105020502,
+        "clopper_pearson_width": 0.24746767327407793,
+        "mean_realised_recall": 0.9056358362499991,
+        "n": 20,
+        "shortfall_rate": 0.38125
+      },
+      {
+        "audit_recall": 0.92,
+        "clopper_pearson_lower": 0.807657216404037,
+        "clopper_pearson_upper": 0.9777720363450695,
+        "clopper_pearson_width": 0.1701148199410325,
+        "mean_realised_recall": 0.9037783337500008,
+        "n": 50,
+        "shortfall_rate": 0.4075
+      },
+      {
+        "audit_recall": 0.91,
+        "clopper_pearson_lower": 0.8360177449703639,
+        "clopper_pearson_upper": 0.9580164043716002,
+        "clopper_pearson_width": 0.12199865940123633,
+        "mean_realised_recall": 0.9017546600000005,
+        "n": 100,
+        "shortfall_rate": 0.4365
+      },
+      {
+        "audit_recall": 0.905,
+        "clopper_pearson_lower": 0.8556233600231489,
+        "clopper_pearson_upper": 0.9418303902748975,
+        "clopper_pearson_width": 0.08620703025174858,
+        "mean_realised_recall": 0.9019992650000023,
+        "n": 200,
+        "shortfall_rate": 0.42475
+      },
+      {
+        "audit_recall": 0.902,
+        "clopper_pearson_lower": 0.8725114573141042,
+        "clopper_pearson_upper": 0.92661741439209,
+        "clopper_pearson_width": 0.05410595707798582,
+        "mean_realised_recall": 0.9015234850000021,
+        "n": 500,
+        "shortfall_rate": 0.426
+      },
+      {
+        "audit_recall": 0.901,
+        "clopper_pearson_lower": 0.8807915173137764,
+        "clopper_pearson_upper": 0.9188088710526419,
+        "clopper_pearson_width": 0.0380173537388655,
+        "mean_realised_recall": 0.9014527449999981,
+        "n": 1000,
+        "shortfall_rate": 0.42025
+      }
+    ],
+    "heldout": 200000,
+    "reps": 4000,
+    "score_mean": 0.7,
+    "score_sd": 0.15,
+    "target_recall": 0.9
+  },
+  "provenance": {
+    "command": "retrievalaudit audit-size-sim --seed 7 --reps 4000 --heldout 200000 --out results/1755-audit-size-sim.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T19:12:42Z",
+    "wall_s": 3.902598806
+  },
+  "summary": {
+    "first_n_with_shortfall_below_0_20": null,
+    "realised_recall_shortfall_rate_at_n50": 0.4075,
+    "realised_recall_shortfall_rate_at_n500": 0.426,
+    "shortfall_not_larger_at_n500_than_n50": false
+  }
+}

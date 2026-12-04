@@ -402,3 +402,15 @@ Metric: /two_check/false_withhold_share_at_low_base_rate (expected 0.30-0.46; an
 Falsifier: the two-check false-withhold share at base rate 0.02 falls outside 0.30-0.46, or is not below the single-check share.
 
 Synthetic fixture; independence of the two checks and fixed TPR/FPR are assumptions, not measured verifier behaviour.
+
+## 2026-12-04T19:12:38Z audit-size-sim proposal:31b9aeb1a10920eb4f41c457dd273163f67837c06a1c59db7849dd901cf28b0a
+
+Hypothesis: with supported-citation verifier scores Normal(0.7,0.15), a keep-threshold set at the ceil(0.10*n)-th smallest of n=50 audited supported scores (seed 7, 4000 audit replicates, one held-out draw of 200000 supported scores) gives a share of replicates whose realised held-out recall is below the 0.90 target within 0.38-0.58 (analytic about 0.47); the shortfall rate falls below 0.20 only at n of 500 or more, and is not larger at n=500 than at n=50.
+
+Implementation choices fixed before the run: audit sizes {20, 50, 100, 200, 500, 1000}; the threshold is the ceil(0.10*n)-th smallest audited score and the audit keeps scores at or above it; realised recall is the share of the held-out draw at or above the threshold; the audit recall interval is the two-sided 95% Clopper-Pearson interval of (kept audited)/n, reported as mean width per n. Normal draws use Box-Muller from Pcg64Mcg.
+
+Metric: /summary/realised_recall_shortfall_rate_at_n50 (expected 0.38-0.58).
+
+Falsifier: the shortfall rate at n=50 falls outside 0.38-0.58, or the shortfall rate at n=500 is not below that at n=50.
+
+Synthetic fixture; the Gaussian score model and independence of audited and held-out scores are assumptions, not measured verifier output.

@@ -323,3 +323,16 @@ false-withhold share (supported answers among withheld) was 0.8427
 (`/single_check/false_withhold_share_at_low_base_rate`) and the rule requiring two independent checks to
 both flag gave 0.3705 (`/two_check/false_withhold_share_at_low_base_rate`), inside the pre-registered
 0.30-0.46 range. Synthetic fixture; independence of the two checks and fixed TPR/FPR are assumptions.
+
+### Audit size
+
+`results/1755-audit-size-sim.json` sets a keep-threshold at the 10th-percentile score of n audited supported
+citations (Normal(0.7,0.15) scores, 4000 replicates per n, one held-out draw of 200000, seed 7) and counts
+replicates whose realised held-out recall is below the 0.90 target. At n=50 the shortfall rate was 0.4075
+(`/summary/realised_recall_shortfall_rate_at_n50`), inside the pre-registered 0.38-0.58 range. The rest of
+the hypothesis failed: the rate at n=500 was 0.426 (`/summary/realised_recall_shortfall_rate_at_n500`), not
+below that at n=50 (`/summary/shortfall_not_larger_at_n500_than_n50` is false), and it never fell below 0.20
+at any audited size (`/summary/first_n_with_shortfall_below_0_20` is null). A sample percentile lands below
+the true one about half the time at any n, so more audits narrow the interval but do not make the target
+safe. The Clopper-Pearson width of the audit recall fell from 0.2475 at n=20 to 0.0380 at n=1000
+(`/audit_size_sim/grid`). Synthetic Gaussian fixture; independence of audited and held-out scores is an assumption.
