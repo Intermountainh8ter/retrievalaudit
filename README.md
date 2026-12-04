@@ -267,3 +267,14 @@ unfaithful by construction was 0.45461978740801307
 a mark-everything-correct baseline gives 0.6665
 (`/citations/mark_all_correct_unfaithful_share`). Synthetic fixture; the retention
 probability is an assumption, not a measured rate.
+
+### Withhold rules
+
+`results/1728-withhold-rules.json` draws 2000 synthetic claim-citation pairs (seed 7;
+shares 0.5 supported, 0.25 partial, 0.25 unsupported; Gaussian verifier scores) and compares a
+binary threshold at 0.65 with a three-way rule that withholds below 0.35 and flags 0.35 to 0.65.
+The binary false-withhold rate was 0.141 (`/withhold_rules/binary/false_withhold_rate`), inside the
+pre-registered 0.12-0.20; the three-way rate was 0.002 (`/withhold_rules/three_way/false_withhold_rate`).
+The three-way rule missed 0.158 of unsupported claims (`/withhold_rules/three_way/missed_unsupported_rate`)
+versus 0.006 for binary (`/withhold_rules/binary/missed_unsupported_rate`), a gap of 0.152
+(`/withhold_rules/missed_unsupported_gap`). Synthetic fixture; the score model is an assumption.

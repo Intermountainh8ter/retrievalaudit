@@ -1,0 +1,54 @@
+{
+  "provenance": {
+    "command": "retrievalaudit withhold-rules --seed 7 --n 2000 --out results/1728-withhold-rules.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T17:00:47Z",
+    "wall_s": 0.000297789
+  },
+  "withhold_rules": {
+    "binary": {
+      "false_withhold_rate": 0.141,
+      "missed_unsupported_rate": 0.006000000000000005
+    },
+    "binary_threshold": 0.65,
+    "classes": {
+      "partial": {
+        "binary_withheld": 374,
+        "n": 500,
+        "three_way_flagged": 323,
+        "three_way_withheld": 51
+      },
+      "supported": {
+        "binary_withheld": 141,
+        "n": 1000,
+        "three_way_flagged": 139,
+        "three_way_withheld": 2
+      },
+      "unsupported": {
+        "binary_withheld": 497,
+        "n": 500,
+        "three_way_flagged": 76,
+        "three_way_withheld": 421
+      }
+    },
+    "missed_unsupported_gap": 0.15200000000000002,
+    "n": 2000,
+    "score_sd": 0.15,
+    "three_way": {
+      "false_withhold_rate": 0.002,
+      "missed_unsupported_rate": 0.15800000000000003,
+      "supported_flag_rate": 0.139
+    },
+    "three_way_flag_below": 0.65,
+    "three_way_withhold_below": 0.35
+  }
+}

@@ -325,3 +325,18 @@ Falsifier: the measured share falls outside 0.40-0.50, or the check accepts fewe
 0.95 of true-source citations.
 
 Synthetic fixture; the retention probability is an assumption, not a measured rate.
+
+## 2026-12-04T17:00:37Z withhold-rules proposal:8b3f078ee73461739cf1c023852b86bb55d64a2f3098bd14c4f888114e6e7ce4
+
+Hypothesis: on a synthetic fixture of 2000 claim-citation pairs (shares 0.5 supported,
+0.25 partial, 0.25 unsupported; verifier-score means 0.8, 0.55, 0.2, sd 0.15; seed 7), a
+binary rule withholding scores below 0.65 withholds 0.12 to 0.20 of supported claims; a
+three-way rule (withhold below 0.35, flag 0.35 to 0.65, accept above) cuts that below 0.03;
+and it leaves more unsupported claims unwithheld than the binary rule by at least 0.05 absolute.
+
+Metric: /withhold_rules/binary/false_withhold_rate (expected 0.12-0.20; analytic 0.159).
+
+Falsifier: binary false_withhold_rate outside 0.12-0.20, or three-way false_withhold_rate at
+or above 0.03, or the three-way missed-unsupported rate exceeding the binary one by less than 0.05.
+
+Synthetic fixture; Gaussian score model and class means are assumptions, not measured verifier output.
