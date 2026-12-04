@@ -24,6 +24,7 @@ pub mod paraphrase;
 pub mod pinpoint;
 pub mod ppvsim;
 pub mod riskcoveragesim;
+pub mod twoverifiersim;
 pub mod abstention_flip;
 pub mod scoregap;
 pub mod sharedwrong;

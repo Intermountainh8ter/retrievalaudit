@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "command": "retrievalaudit two-verifier-sim --seed 7 --n 200000 --out results/1761-two-verifier-sim.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T19:41:56Z",
+    "wall_s": 0.082366124
+  },
+  "two_verifier_sim": {
+    "grid": [
+      {
+        "both_kept": 167764,
+        "both_kept_unsupported_rate": 0.07008058939939439,
+        "both_withheld_supported_share": 0.02518167673725451,
+        "either_kept": 114442,
+        "either_kept_unsupported_rate": 0.009131262997850439,
+        "either_withheld_supported_share": 0.291432606209814,
+        "kept_unsupported_rate_gap": -0.06094932640154395,
+        "noise_correlation": 0.0
+      },
+      {
+        "both_kept": 162198,
+        "both_kept_unsupported_rate": 0.06440276698849554,
+        "both_withheld_supported_share": 0.053384068367537896,
+        "either_kept": 120387,
+        "either_kept_unsupported_rate": 0.018116574048692966,
+        "either_withheld_supported_share": 0.26264113280518997,
+        "kept_unsupported_rate_gap": -0.04628619293980257,
+        "noise_correlation": 0.4
+      },
+      {
+        "both_kept": 153143,
+        "both_kept_unsupported_rate": 0.05752140156585675,
+        "both_withheld_supported_share": 0.09741607884336385,
+        "either_kept": 128744,
+        "either_kept_unsupported_rate": 0.030657739389796806,
+        "either_withheld_supported_share": 0.21958952423833109,
+        "kept_unsupported_rate_gap": -0.026863662176059944,
+        "noise_correlation": 0.8
+      }
+    ],
+    "headline_correlation": 0.8,
+    "n_claims_per_correlation": 200000,
+    "unsupported_share": 0.2
+  },
+  "union_minus_intersection": {
+    "abs_gap_at_corr_0_0_larger_than_at_0_8": true,
+    "either_withholds_more_supported_at_every_corr": true,
+    "kept_unsupported_rate_gap": -0.026863662176059944
+  }
+}

@@ -434,3 +434,15 @@ A first run of the above design wrote results/1756-risk-coverage-sim.json with t
 ### 2026-12-04T19:17:35Z second amendment to risk-coverage-sim (same proposal hash)
 
 The rerun with tail weight 0.1 also failed tuning: m reached its bound 10.0 and the risk gap at 90% coverage was 0.0242 (aurc_gap_abs 0.0091 there, not a valid result). Design change fixed before the next run: tail weight 0.1 becomes 0.03. Hypothesis, metric, expected range and falsifier unchanged; the output file is overwritten.
+
+## 2026-12-04T19:41:45Z two-verifier-sim proposal:981cef5419667662c7283bf6b15c98eaba8282e6bc3ebdb6a9aec4957ef4237c
+
+Hypothesis: with 20% unsupported claims, two verifiers each with score means +1 (supported) and -1 (unsupported), unit-variance noise, keep threshold 0 and noise correlation 0.8 (200000 claims, seed 7), the kept-set unsupported rate under withhold-if-either minus that under withhold-if-both lies between -0.035 and -0.018; the absolute gap at correlation 0.0 is larger than at 0.8; and withhold-if-either withholds a larger share of supported claims than withhold-if-both at every correlation in {0.0, 0.4, 0.8}.
+
+Implementation choices fixed before the run: noise_i = sqrt(rho)*c + sqrt(1-rho)*e_i with c, e_1, e_2 independent standard Normal (Box-Muller from Pcg64Mcg); a claim is kept when the rule does not withhold; withhold-if-either withholds when either score is below 0, withhold-if-both only when both are below 0; kept-set unsupported rate is unsupported among kept; withheld supported share is supported claims withheld over all supported claims. Correlation grid {0.0, 0.4, 0.8}, same claims drawn per correlation from one seeded stream.
+
+Metric: /union_minus_intersection/kept_unsupported_rate_gap (expected -0.035 to -0.018, at correlation 0.8).
+
+Falsifier: gap outside [-0.035, -0.018] at correlation 0.8, or absolute gap at correlation 0.0 not larger than at 0.8, or withhold-if-either not withholding more supported claims at some tested correlation.
+
+Synthetic fixture; Gaussian scores and the shared-noise model are assumptions, not measured verifier output.

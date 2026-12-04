@@ -346,3 +346,7 @@ to match risk at 90% coverage. Risk at 90% coverage was 0.12635 for shape A and 
 (`/risk_coverage_sim/aurc_gap_abs`), inside the pre-registered 0.01-0.08 range, and the curves crossed once on the 50%-100% grid
 (`/risk_coverage_sim/crossings_50_100`). The tail weight was changed twice before this run because tuning was infeasible at 0.3 and 0.1
 (see `preregistration_additions.md`). Synthetic Gaussian shapes; the gap is just above the lower bound.
+
+### Two-verifier rule
+
+`results/1761-two-verifier-sim.json` draws two synthetic Normal-score verifiers (means +1 and -1, 20% unsupported claims, 200000 claims, seed 7) with shared noise. At noise correlation 0.8 the kept-set unsupported rate under withhold-if-either minus that under withhold-if-both was -0.026863662176059944 (`/union_minus_intersection/kept_unsupported_rate_gap`), inside the pre-registered -0.035 to -0.018 range. The absolute gap at correlation 0.0 was larger (`/union_minus_intersection/abs_gap_at_corr_0_0_larger_than_at_0_8`), and withhold-if-either withheld more supported claims at every tested correlation (`/union_minus_intersection/either_withholds_more_supported_at_every_corr`). Synthetic fixture; Gaussian scores and the shared-noise model are assumptions.
