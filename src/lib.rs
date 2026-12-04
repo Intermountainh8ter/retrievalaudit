@@ -17,6 +17,7 @@ pub mod abstain;
 pub mod chunksupport;
 pub mod citefaith;
 pub mod coverage;
+pub mod fdrsim;
 pub mod ladder;
 pub mod paraphrase;
 pub mod pinpoint;

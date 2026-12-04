@@ -303,3 +303,14 @@ The answerable false-withhold rate stayed flat: its range across shares was 0.01
 from 0.7534 at share 0.05 (`/unanswerable_sweep/by_share/0.05/false_share_of_withholds`) to 0.1354 at
 share 0.50 (`/unanswerable_sweep/by_share/0.50/false_share_of_withholds`), inside the pre-registered
 0.10-0.18, with the verifier unchanged. Synthetic fixture; the Gaussian score model is an assumption.
+
+### FDR per sentence
+
+`results/1752-fdr-sim.json` compares Benjamini-Hochberg per-sentence withholding at q = 0.1 with one
+answer-level min-score threshold at the same budget (20000 test answers of 4 cited sentences, seed 7).
+BH's kept false-discovery proportion was 0.0297 (`/fdr_sim/bh_kept_false_discovery_proportion`), inside
+the pre-registered 0.02-0.04 range. BH kept 0.1872 of supported sentences
+(`/fdr_sim/bh_kept_share_of_supported`) against 0.0607 for the answer-level rule
+(`/fdr_sim/answer_level_kept_share_of_supported`), whose kept false-discovery proportion was 0.0935
+(`/fdr_sim/answer_level_kept_false_discovery_proportion`). Synthetic Gaussian scores with independent
+sentences; the unsupported share of 0.3 is an assumption.

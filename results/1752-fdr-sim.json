@@ -1,0 +1,31 @@
+{
+  "fdr_sim": {
+    "answer_level_kept_false_discovery_proportion": 0.09348290598290598,
+    "answer_level_kept_sentences": 3744,
+    "answer_level_kept_share_of_supported": 0.06068516664282649,
+    "answer_level_threshold": 0.6563815988648936,
+    "bh_kept_false_discovery_proportion": 0.02974149911979987,
+    "bh_kept_sentences": 10793,
+    "bh_kept_share_of_supported": 0.18724073809183236,
+    "bh_share_minus_answer_level_share": 0.12655557144900587,
+    "n_answers": 20000,
+    "q": 0.1,
+    "sentences_per_answer": 4,
+    "unsupported_probability": 0.3
+  },
+  "provenance": {
+    "command": "retrievalaudit fdr-sim --seed 7 --n 20000 --out results/1752-fdr-sim.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T18:58:41Z",
+    "wall_s": 0.02650226
+  }
+}

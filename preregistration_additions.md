@@ -378,3 +378,15 @@ Metric: /coverage_at_budget/gap_minus_max_at_rho_0_90 (expected 0.02-0.30).
 Falsifier: gap_minus_max at rho=0.9 at or below 0.0 or above 0.30, or the realised accepted-wrong rate of either rule on the test split differing from 0.05 by more than 0.02, or the advantage decreasing by more than 0.01 anywhere over the rho grid.
 
 Synthetic fixture; the Gaussian score model and correlation form are assumptions, not measured retriever output.
+
+## 2026-12-04T18:58:40Z fdr-sim proposal:42b62825c3d6f867d174a8fad8c6d39fe31486d95ccfe6191a8b97d52ae8e2a9
+
+Hypothesis: on a synthetic fixture (seed 7; 20000 calibration and 20000 test answers of 4 cited sentences each; each sentence unsupported with probability 0.3; verifier score Normal(0.7,0.15) if supported and Normal(0.5,0.15) if unsupported), keeping sentences by Benjamini-Hochberg at q=0.10 over empirical p-values (p=(1+#calibration unsupported scores >= s)/(n_unsup+1)) gives a realised false-discovery proportion among kept sentences on the test split between 0.02 and 0.04, below q=0.10, because BH controls FDR at about q times the unsupported share (0.3); and a single answer-level min-score threshold calibrated to the same 0.10 false-discovery budget on the calibration split keeps a smaller share of supported sentences than BH.
+
+Implementation choices fixed before the run: BH is applied once over all test sentences pooled (m = 4 x 20000), keeping those with p at or below the largest k*q/m satisfying the step-up rule; the answer-level rule keeps an answer whole when the minimum of its four sentence scores is at or above a threshold, the lowest threshold on the calibration split whose kept sentences satisfy (unsupported+1)/(kept+1) <= 0.10; kept share of supported sentences is supported sentences kept divided by all supported sentences on the test split; false-discovery proportion is unsupported kept divided by kept.
+
+Metric: /fdr_sim/bh_kept_false_discovery_proportion (expected 0.02-0.04).
+
+Falsifier: BH kept false-discovery proportion below 0.02 or above 0.04, or the answer-level rule keeping a share of supported sentences at or above BH's.
+
+Synthetic fixture; the Gaussian score model, independence of sentences within an answer and the unsupported share are assumptions, not measured verifier output.
