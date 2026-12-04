@@ -414,3 +414,23 @@ Metric: /summary/realised_recall_shortfall_rate_at_n50 (expected 0.38-0.58).
 Falsifier: the shortfall rate at n=50 falls outside 0.38-0.58, or the shortfall rate at n=500 is not below that at n=50.
 
 Synthetic fixture; the Gaussian score model and independence of audited and held-out scores are assumptions, not measured verifier output.
+
+## 2026-12-04T19:17:00Z risk-coverage-sim proposal:591e847caf9b6125ca89c11926354af19a145a1766772911c3109c246ca659d8
+
+Hypothesis: two synthetic verifier score distributions tuned to equal selective risk at 90% coverage (absolute difference under 0.002) still differ in AURC by at least 0.01 in absolute terms, and their risk-coverage curves cross at least once on the 50%-100% coverage grid, so a one-threshold comparison cannot rank them.
+
+Implementation choices fixed before the run: n=200000 answers, unsupported share 0.2; shape A has supported scores Normal(2,1) and unsupported Normal(0,1); shape B has unsupported Normal(0,1) and a supported mixture of 0.7 Normal(m,1) and 0.3 Normal(0,2.5^2), with m found by bisection (60 steps, m in [0,6]) so empirical risk at 90% coverage matches shape A's. Risk at coverage c is the unsupported share among the top ceil(c*n) scores. AURC is the mean risk over coverage 0.01,0.02,...,1.00. Crossings are sign changes of the risk difference over coverage 0.50,0.51,...,1.00 (ignoring differences under 1e-9).
+
+Metric: /risk_coverage_sim/aurc_gap_abs (expected 0.01-0.08).
+
+Falsifier: aurc_gap_abs below 0.01, or the curves never cross on the grid, or the risk at 90% coverage differs by 0.002 or more after tuning.
+
+Synthetic fixture; Gaussian shapes, the mixture weights and the unsupported share are assumptions, not measured verifier output.
+
+### 2026-12-04T19:17:20Z amendment to risk-coverage-sim (same proposal hash)
+
+A first run of the above design wrote results/1756-risk-coverage-sim.json with tuning failed: m reached its upper bound 6.0 and the risk gap at 90% coverage was 0.0709, so the tuning precondition was not met. That output is discarded and overwritten by the rerun. Design change fixed before the rerun: tail weight 0.3 becomes 0.1, and m is searched in [0,10]. Hypothesis, metric, expected range and falsifier are unchanged.
+
+### 2026-12-04T19:17:35Z second amendment to risk-coverage-sim (same proposal hash)
+
+The rerun with tail weight 0.1 also failed tuning: m reached its bound 10.0 and the risk gap at 90% coverage was 0.0242 (aurc_gap_abs 0.0091 there, not a valid result). Design change fixed before the next run: tail weight 0.1 becomes 0.03. Hypothesis, metric, expected range and falsifier unchanged; the output file is overwritten.

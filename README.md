@@ -336,3 +336,13 @@ at any audited size (`/summary/first_n_with_shortfall_below_0_20` is null). A sa
 the true one about half the time at any n, so more audits narrow the interval but do not make the target
 safe. The Clopper-Pearson width of the audit recall fell from 0.2475 at n=20 to 0.0380 at n=1000
 (`/audit_size_sim/grid`). Synthetic Gaussian fixture; independence of audited and held-out scores is an assumption.
+
+### Risk-coverage
+
+`results/1756-risk-coverage-sim.json` compares two synthetic verifier score shapes (200000 answers, 0.2 unsupported, seed 7):
+equal-variance Normal, and a supported-score mixture with a 0.03-weight wide tail whose main-component mean was tuned
+to match risk at 90% coverage. Risk at 90% coverage was 0.12635 for shape A and 0.12635555555555555 for shape B
+(`/risk_coverage_sim/risk_gap_at_90_abs`, 5.5555555555641956e-06), so the one-threshold comparison ties them. Their AURC differed by 0.010984483466789367
+(`/risk_coverage_sim/aurc_gap_abs`), inside the pre-registered 0.01-0.08 range, and the curves crossed once on the 50%-100% grid
+(`/risk_coverage_sim/crossings_50_100`). The tail weight was changed twice before this run because tuning was infeasible at 0.3 and 0.1
+(see `preregistration_additions.md`). Synthetic Gaussian shapes; the gap is just above the lower bound.
