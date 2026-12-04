@@ -1,0 +1,40 @@
+{
+  "link_failure_sim": {
+    "grid": [
+      {
+        "failure_rate": 0.05,
+        "lost_correct_share_no_recheck": 0.05466666666666667,
+        "lost_correct_share_one_recheck": 0.0013333333333333333
+      },
+      {
+        "failure_rate": 0.1,
+        "lost_correct_share_no_recheck": 0.10733333333333334,
+        "lost_correct_share_one_recheck": 0.011
+      },
+      {
+        "failure_rate": 0.2,
+        "lost_correct_share_no_recheck": 0.21433333333333332,
+        "lost_correct_share_one_recheck": 0.04666666666666667
+      }
+    ],
+    "lost_correct_share_no_recheck_at_q_0_10": 0.10733333333333334,
+    "lost_correct_share_one_recheck_at_q_0_10": 0.011,
+    "n_answers": 3000,
+    "seed": 7
+  },
+  "provenance": {
+    "command": "retrievalaudit link-failure-sim --seed 7 --n-answers 3000 --out results/1796-link-failure-sim.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T22:51:05Z",
+    "wall_s": 0.000103377
+  }
+}

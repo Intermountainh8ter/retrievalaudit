@@ -458,3 +458,15 @@ Metric: /summary/touch_rate_minus_result_rate_at_f_0_70 (expected 0.99-1.0).
 Falsifier: gap below 0.99 at f = 0.70, or a gap that decreases between adjacent grid fractions.
 
 Synthetic fixture; the result-only rate is zero by construction of the filter, so this quantifies only the size of the path-audit signal under a uniform-visit assumption, not any real index.
+
+## 2026-12-04T22:50:59Z link-failure-sim proposal:bc64b2b8ce947478b2a6b9c20e70e102d4f90e4ca010f8421e92ec53df532f6c
+
+Hypothesis: on a synthetic fixture of 3000 correct answers (seed 7), each with one citation link whose fetch fails independently per attempt at rate q = 0.10, a withhold-on-failure verifier without re-check loses at least 0.09 of correct answers, and a single re-check cuts that loss to at most 0.02.
+
+Implementation choices fixed before the run: one link per answer; an attempt fails if a seeded uniform draw is below q; no re-check withholds on the first failure; one re-check withholds only when the first and second attempts both fail. Grid q in {0.05, 0.10, 0.20}, same uniform draws (two per answer) reused across q from one Pcg64Mcg stream.
+
+Metric: /link_failure_sim/lost_correct_share_no_recheck_at_q_0_10 (expected 0.09-0.11).
+
+Falsifier: no-re-check lost share at q = 0.10 outside 0.09-0.11, or one-re-check share above 0.02.
+
+Synthetic fixture; independence of failures across attempts is an assumption, not a measured link-failure rate.

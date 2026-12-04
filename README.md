@@ -354,3 +354,7 @@ to match risk at 90% coverage. Risk at 90% coverage was 0.12635 for shape A and 
 ### Deletion leak
 
 `results/1779-deletion-leak-sim.json` tombstones a fraction of a 10000-item synthetic index; each of 2000 queries visits 8 uniformly drawn items and returns the top 5 non-tombstoned. A result-only audit flagged 0.0 of queries at every deleted fraction by construction, while a path audit that flags any visited tombstoned item had a touch-minus-result gap of 1.0 at f = 0.70 (`/summary/touch_rate_minus_result_rate_at_f_0_70`), inside the pre-registered 0.99-1.0 range; the gap was monotone nondecreasing (`/summary/gap_monotone_nondecreasing`). Synthetic fixture; the uniform-visit model is an assumption.
+
+### Link-failure sim
+
+`results/1796-link-failure-sim.json` gives each of 3000 synthetic correct answers one citation link whose fetch fails independently per attempt (seed 7). At a failure rate of 0.10 a withhold-on-failure verifier lost 0.10733 of correct answers (`/link_failure_sim/lost_correct_share_no_recheck_at_q_0_10`), inside the pre-registered 0.09-0.11 range; one re-check cut the loss to 0.011 (`/link_failure_sim/lost_correct_share_one_recheck_at_q_0_10`), under the 0.02 bound. Synthetic fixture; independence of failures across attempts is an assumption, not a measured link-failure rate.
