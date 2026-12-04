@@ -1,0 +1,82 @@
+{
+  "provenance": {
+    "command": "retrievalaudit withhold-floor-sim --seed 7 --n-answers 20000 --out results/1801-withhold-floor-sim.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T23:16:08Z",
+    "wall_s": 0.003235868
+  },
+  "withhold_floor": {
+    "always_withhold": {
+      "false_withhold_share": 1.0,
+      "net_useful": 0.0,
+      "unsupported_delivered_share": 0.0
+    },
+    "always_withhold_lowest_unsupported_delivered": true,
+    "always_withhold_net_below_verifiers_reject_le_0_50": true,
+    "false_withhold_share_at_reject_0_30": 0.2961598501404933,
+    "grid": [
+      {
+        "false_reject_rate": 0.0,
+        "false_withhold_share": 0.0,
+        "net_useful": 0.77985,
+        "unsupported_delivered_share": 0.0209
+      },
+      {
+        "false_reject_rate": 0.1,
+        "false_withhold_share": 0.09697158913518576,
+        "net_useful": 0.7022,
+        "unsupported_delivered_share": 0.0209
+      },
+      {
+        "false_reject_rate": 0.2,
+        "false_withhold_share": 0.1961286294099282,
+        "net_useful": 0.6228,
+        "unsupported_delivered_share": 0.0209
+      },
+      {
+        "false_reject_rate": 0.3,
+        "false_withhold_share": 0.2961598501404933,
+        "net_useful": 0.5427,
+        "unsupported_delivered_share": 0.0209
+      },
+      {
+        "false_reject_rate": 0.4,
+        "false_withhold_share": 0.396066187948798,
+        "net_useful": 0.4627,
+        "unsupported_delivered_share": 0.0209
+      },
+      {
+        "false_reject_rate": 0.5,
+        "false_withhold_share": 0.49778332812987824,
+        "net_useful": 0.38125,
+        "unsupported_delivered_share": 0.0209
+      },
+      {
+        "false_reject_rate": 0.6,
+        "false_withhold_share": 0.5961286294099282,
+        "net_useful": 0.3025,
+        "unsupported_delivered_share": 0.0209
+      },
+      {
+        "false_reject_rate": 0.8,
+        "false_withhold_share": 0.7991258195441774,
+        "net_useful": 0.13995,
+        "unsupported_delivered_share": 0.0209
+      }
+    ],
+    "n_answers": 20000,
+    "seed": 7,
+    "unsupported_delivered_share_at_reject_0_30": 0.0209,
+    "unsupported_share": 0.2,
+    "verifier_miss_rate": 0.1
+  }
+}

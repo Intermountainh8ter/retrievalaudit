@@ -292,6 +292,15 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Model-free sim of false-withhold share and net-useful score over verifier false-reject rate, with an always-withhold floor.
+    WithholdFloorSim {
+        #[arg(long, default_value_t = 7)]
+        seed: u64,
+        #[arg(long, default_value_t = 20000)]
+        n_answers: usize,
+        #[arg(long)]
+        out: PathBuf,
+    },
     /// Model-free chunk-support check: share of 8-token spans whole inside one chunk, per chunk size and overlap.
     ChunkSupport {
         #[arg(long, default_value_t = 7)]
@@ -874,6 +883,25 @@ fn main() -> anyhow::Result<()> {
                 "started_at": utc_iso(started),
                 "seeds": [seed],
                 "command": format!("retrievalaudit link-multi-sim --seed {seed} --n-answers {n_answers} --out {}", out.display()),
+                "hardware": "cpu",
+                "wall_s": t0.elapsed().as_secs_f64(),
+                "data_sources": [{"url": "synthetic: generated in-crate from seed, no external data", "license": "MIT"}],
+            });
+            if let Some(d) = out.parent() {
+                std::fs::create_dir_all(d)?;
+            }
+            std::fs::write(&out, serde_json::to_string_pretty(&doc)? + "\n")?;
+        }
+        Cmd::WithholdFloorSim { seed, n_answers, out } => {
+            let t0 = std::time::Instant::now();
+            let started = std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)?
+                .as_secs();
+            let mut doc = retrievalaudit::withholdfloor::run_withhold_floor_sim(seed, n_answers);
+            doc["provenance"] = serde_json::json!({
+                "started_at": utc_iso(started),
+                "seeds": [seed],
+                "command": format!("retrievalaudit withhold-floor-sim --seed {seed} --n-answers {n_answers} --out {}", out.display()),
                 "hardware": "cpu",
                 "wall_s": t0.elapsed().as_secs_f64(),
                 "data_sources": [{"url": "synthetic: generated in-crate from seed, no external data", "license": "MIT"}],

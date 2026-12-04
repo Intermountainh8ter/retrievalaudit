@@ -482,3 +482,15 @@ Metric: /link_multi_sim/strict_withhold_share_at_q_0_10_n_5 (expected 0.39-0.43)
 Falsifier: strict share at q=0.10, n=5 outside 0.39-0.43, or lenient share above 0.10 at that point, or non-monotone strict share on the grid.
 
 Synthetic fixture; independence of link failures is an assumption, not a measured rate.
+
+## 2026-12-04T23:16:01Z withhold-floor-sim proposal:b5c70333678230d97e50171389749c2c848da95e00306e4fe7aa02c51864a5c0
+
+Hypothesis: on 20000 synthetic answers (seed 7, unsupported share 0.2, verifier miss rate on unsupported answers fixed at 0.10), a verifier with false-reject rate 0.30 withholds 0.29-0.31 of supported answers and delivers 0.017-0.023 of all answers as unsupported; an always-withhold responder has the lowest unsupported-delivered share on the grid (0.0) and a net-useful score (supported delivered minus unsupported delivered, per answer) of 0.0, below every verifier with false-reject rate at or under 0.50.
+
+Implementation choices fixed before the run: two uniform draws per answer from one Pcg64Mcg stream (first below 0.2 marks unsupported; second compared with the miss rate or the false-reject rate); grid of false-reject rate in {0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8}.
+
+Metric: /withhold_floor/false_withhold_share_at_reject_0_30 (expected 0.29-0.31).
+
+Falsifier: false-withhold share at 0.30 outside 0.29-0.31, or unsupported-delivered share there outside 0.017-0.023, or the floor not lowest in unsupported-delivered share, or its net-useful not below every verifier with reject rate at or under 0.50.
+
+Synthetic fixture; independent verifier errors are an assumption, not a measured rate.
