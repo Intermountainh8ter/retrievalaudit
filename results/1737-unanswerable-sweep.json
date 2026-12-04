@@ -1,0 +1,125 @@
+{
+  "provenance": {
+    "command": "retrievalaudit unanswerable-sweep --seed 7 --n 4000 --out results/1737-unanswerable-sweep.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T17:53:53Z",
+    "wall_s": 0.001314794
+  },
+  "unanswerable_sweep": {
+    "answerable_false_withhold_range": 0.013134920634920638,
+    "by_share": {
+      "0.05": {
+        "answerable_false_withhold_rate": 0.16,
+        "false_share_of_withholds": 0.7534076827757125,
+        "false_withhold_rate_all_questions": 0.152,
+        "false_withholds": 608,
+        "n_answerable": 3800,
+        "n_unanswerable": 200,
+        "true_withholds": 199,
+        "unanswerable_withhold_rate": 0.995
+      },
+      "0.10": {
+        "answerable_false_withhold_rate": 0.15222222222222223,
+        "false_share_of_withholds": 0.5780590717299579,
+        "false_withhold_rate_all_questions": 0.137,
+        "false_withholds": 548,
+        "n_answerable": 3600,
+        "n_unanswerable": 400,
+        "true_withholds": 400,
+        "unanswerable_withhold_rate": 1.0
+      },
+      "0.15": {
+        "answerable_false_withhold_rate": 0.15676470588235294,
+        "false_share_of_withholds": 0.470432480141218,
+        "false_withhold_rate_all_questions": 0.13325,
+        "false_withholds": 533,
+        "n_answerable": 3400,
+        "n_unanswerable": 600,
+        "true_withholds": 600,
+        "unanswerable_withhold_rate": 1.0
+      },
+      "0.20": {
+        "answerable_false_withhold_rate": 0.1621875,
+        "false_share_of_withholds": 0.3937784522003035,
+        "false_withhold_rate_all_questions": 0.12975,
+        "false_withholds": 519,
+        "n_answerable": 3200,
+        "n_unanswerable": 800,
+        "true_withholds": 799,
+        "unanswerable_withhold_rate": 0.99875
+      },
+      "0.25": {
+        "answerable_false_withhold_rate": 0.15566666666666668,
+        "false_share_of_withholds": 0.3183367416496251,
+        "false_withhold_rate_all_questions": 0.11675,
+        "false_withholds": 467,
+        "n_answerable": 3000,
+        "n_unanswerable": 1000,
+        "true_withholds": 1000,
+        "unanswerable_withhold_rate": 1.0
+      },
+      "0.30": {
+        "answerable_false_withhold_rate": 0.16535714285714287,
+        "false_share_of_withholds": 0.27874774232390126,
+        "false_withhold_rate_all_questions": 0.11575,
+        "false_withholds": 463,
+        "n_answerable": 2800,
+        "n_unanswerable": 1200,
+        "true_withholds": 1198,
+        "unanswerable_withhold_rate": 0.9983333333333333
+      },
+      "0.35": {
+        "answerable_false_withhold_rate": 0.15730769230769232,
+        "false_share_of_withholds": 0.2264673311184939,
+        "false_withhold_rate_all_questions": 0.10225,
+        "false_withholds": 409,
+        "n_answerable": 2600,
+        "n_unanswerable": 1400,
+        "true_withholds": 1397,
+        "unanswerable_withhold_rate": 0.9978571428571429
+      },
+      "0.40": {
+        "answerable_false_withhold_rate": 0.15333333333333332,
+        "false_share_of_withholds": 0.18737270875763748,
+        "false_withhold_rate_all_questions": 0.092,
+        "false_withholds": 368,
+        "n_answerable": 2400,
+        "n_unanswerable": 1600,
+        "true_withholds": 1596,
+        "unanswerable_withhold_rate": 0.9975
+      },
+      "0.45": {
+        "answerable_false_withhold_rate": 0.16272727272727272,
+        "false_share_of_withholds": 0.1660482374768089,
+        "false_withhold_rate_all_questions": 0.0895,
+        "false_withholds": 358,
+        "n_answerable": 2200,
+        "n_unanswerable": 1800,
+        "true_withholds": 1798,
+        "unanswerable_withhold_rate": 0.9988888888888889
+      },
+      "0.50": {
+        "answerable_false_withhold_rate": 0.1565,
+        "false_share_of_withholds": 0.13543920380787539,
+        "false_withhold_rate_all_questions": 0.07825,
+        "false_withholds": 313,
+        "n_answerable": 2000,
+        "n_unanswerable": 2000,
+        "true_withholds": 1998,
+        "unanswerable_withhold_rate": 0.999
+      }
+    },
+    "n_per_share": 4000,
+    "score_sd": 0.15,
+    "threshold": 0.65
+  }
+}

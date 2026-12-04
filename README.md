@@ -278,3 +278,13 @@ pre-registered 0.12-0.20; the three-way rate was 0.002 (`/withhold_rules/three_w
 The three-way rule missed 0.158 of unsupported claims (`/withhold_rules/three_way/missed_unsupported_rate`)
 versus 0.006 for binary (`/withhold_rules/binary/missed_unsupported_rate`), a gap of 0.152
 (`/withhold_rules/missed_unsupported_gap`). Synthetic fixture; the score model is an assumption.
+
+### Unanswerable-share sweep
+
+`results/1737-unanswerable-sweep.json` applies the 1728 binary rule (threshold 0.65) to 4000 synthetic
+questions per unanswerable share from 0.05 to 0.50 (seed 7; answerable score mean 0.8, unanswerable 0.2, sd 0.15).
+The answerable false-withhold rate stayed flat: its range across shares was 0.0131
+(`/unanswerable_sweep/answerable_false_withhold_range`). The share of all withholds that were false fell
+from 0.7534 at share 0.05 (`/unanswerable_sweep/by_share/0.05/false_share_of_withholds`) to 0.1354 at
+share 0.50 (`/unanswerable_sweep/by_share/0.50/false_share_of_withholds`), inside the pre-registered
+0.10-0.18, with the verifier unchanged. Synthetic fixture; the Gaussian score model is an assumption.

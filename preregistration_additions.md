@@ -340,3 +340,19 @@ Falsifier: binary false_withhold_rate outside 0.12-0.20, or three-way false_with
 or above 0.03, or the three-way missed-unsupported rate exceeding the binary one by less than 0.05.
 
 Synthetic fixture; Gaussian score model and class means are assumptions, not measured verifier output.
+
+## 2026-12-04T17:53:46Z unanswerable-sweep proposal:ac7f8ca61aa96d74d6ae0881a5ad2400eb6dc903b9388d9b24bdde401ad1e81a
+
+Hypothesis: on a synthetic fixture (4000 questions per unanswerable share, seed 7; answerable
+questions carry a supported claim with verifier score mean 0.8, unanswerable ones an unsupported
+claim with mean 0.2, sd 0.15, Gaussian), the 1728 binary withhold rule (threshold 0.65) has an
+answerable false-withhold rate that stays flat across shares 0.05 to 0.50 (max minus min below
+0.03), while the share of all withholds that are false falls from above 0.60 at share 0.05 to
+between 0.10 and 0.18 at share 0.50.
+
+Metric: /unanswerable_sweep/by_share/0.50/false_share_of_withholds (expected 0.10-0.18; analytic about 0.138).
+
+Falsifier: false share of withholds at share 0.50 outside 0.10-0.18, or at share 0.05 at or below
+0.60, or the answerable false-withhold range across shares at or above 0.03.
+
+Synthetic fixture; the Gaussian score model and class means are assumptions, not measured verifier output.
