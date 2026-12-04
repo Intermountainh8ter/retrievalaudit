@@ -84,6 +84,10 @@ the exact-pinpoint rung 1.0 and the document-level verifier 0.0
 (`/pinpoint_corruption/document_level/detection_rate`). Detection was monotone in window
 width. Synthetic fixture; the offset distribution is an assumption, not a measured rate.
 
+### Score-gap vs max-score withholding
+
+`results/1750-score-gap-sim.json` calibrates max-score and rank1-minus-rank2 gap withholding to the same 0.05 accepted-wrong budget (20000 synthetic queries per correlation, seed 7). At rho = 0.9 the gap rule's coverage minus the max rule's was 0.5519959575543204 (`/coverage_at_budget/gap_minus_max_at_rho_0_90`), above the pre-registered 0.02-0.30 range, so that expectation failed. The difference was -0.3095261845386534 at rho = 0 (`/coverage_at_budget/gap_minus_max_at_rho_0_00`): the gap rule was worse there, so the advantage is not an advantage at every correlation. Synthetic Gaussian fixture; the correlation form is an assumption.
+
 ### Withhold under a conformal budget
 
 `results/700-withhold-conformal.json` simulates a verifier that sees missing

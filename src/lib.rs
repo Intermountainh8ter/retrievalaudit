@@ -21,6 +21,7 @@ pub mod ladder;
 pub mod paraphrase;
 pub mod pinpoint;
 pub mod abstention_flip;
+pub mod scoregap;
 pub mod sharedwrong;
 pub mod shiftcoverage;
 pub mod strictness;

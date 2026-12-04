@@ -1,0 +1,80 @@
+{
+  "coverage_at_budget": {
+    "advantage_non_decreasing_within_0_01": true,
+    "budget": 0.05,
+    "by_rho": {
+      "0_00": {
+        "accepted_wrong_rate_gap": 0.05076741440377804,
+        "accepted_wrong_rate_max": 0.05468182917977256,
+        "coverage_gap": 0.0801995012468828,
+        "coverage_max": 0.3897256857855362,
+        "gap_minus_max": -0.3095261845386534,
+        "rho": 0.0,
+        "threshold_gap": 0.39811167668250375,
+        "threshold_max": 0.730123965776461
+      },
+      "0_25": {
+        "accepted_wrong_rate_gap": 0.04864864864864865,
+        "accepted_wrong_rate_max": 0.05615212527964206,
+        "coverage_gap": 0.15731452974476115,
+        "coverage_max": 0.4190088390108253,
+        "gap_minus_max": -0.2616943092660642,
+        "rho": 0.25,
+        "threshold_gap": 0.32504863680692686,
+        "threshold_max": 0.721921132440131
+      },
+      "0_50": {
+        "accepted_wrong_rate_gap": 0.06324582338902147,
+        "accepted_wrong_rate_max": 0.05927342256214149,
+        "coverage_gap": 0.39269634817408705,
+        "coverage_max": 0.3937968984492246,
+        "gap_minus_max": -0.0011005502751375573,
+        "rho": 0.5,
+        "threshold_gap": 0.22744876323995938,
+        "threshold_max": 0.7275523101135427
+      },
+      "0_75": {
+        "accepted_wrong_rate_gap": 0.0503805726712577,
+        "accepted_wrong_rate_max": 0.05099394987035436,
+        "coverage_gap": 0.777601899485556,
+        "coverage_max": 0.43450732093391375,
+        "gap_minus_max": 0.34309457855164227,
+        "rho": 0.75,
+        "threshold_gap": 0.1454095497193647,
+        "threshold_max": 0.716647577399393
+      },
+      "0_90": {
+        "accepted_wrong_rate_gap": 0.05025125628140704,
+        "accepted_wrong_rate_max": 0.04610006554511689,
+        "coverage_gap": 0.9932289034866094,
+        "coverage_max": 0.441232945932289,
+        "gap_minus_max": 0.5519959575543204,
+        "rho": 0.9,
+        "threshold_gap": 0.08712764935027928,
+        "threshold_max": 0.7155096322393244
+      }
+    },
+    "gap_minus_max_at_rho_0_00": -0.3095261845386534,
+    "gap_minus_max_at_rho_0_25": -0.2616943092660642,
+    "gap_minus_max_at_rho_0_50": -0.0011005502751375573,
+    "gap_minus_max_at_rho_0_75": 0.34309457855164227,
+    "gap_minus_max_at_rho_0_90": 0.5519959575543204,
+    "max_abs_accepted_wrong_rate_deviation": 0.013245823389021472,
+    "n": 20000
+  },
+  "provenance": {
+    "command": "retrievalaudit score-gap-sim --seed 7 --n 20000 --out results/1750-score-gap-sim.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T18:50:23Z",
+    "wall_s": 0.178733637
+  }
+}

@@ -366,3 +366,15 @@ Metric: /shift/gap_at_delta_0_50 (expected 0.05-0.12; analytic about 0.08).
 Falsifier: gap at delta 0.5 outside 0.05-0.12, or the unshifted gap more than 0.02 in absolute value, or the gap decreasing anywhere over the shift grid.
 
 Synthetic fixture; the Gaussian score model, class shares and shift form are assumptions, not measured verifier output.
+
+## 2026-12-04T18:50:20Z score-gap-sim proposal:a307b51e9dd0f3276505730cc7e1e41316f9729f202544cc479a4abb97f3cd5a
+
+Hypothesis: on a synthetic fixture (seed 7, 20000 calibration and 20000 test queries per correlation, 50% answerable; per query a shared noise component with weight rho in {0,0.25,0.5,0.75,0.9} is added to the top-2 retrieval scores; answerable queries have a true passage with mean score 0.7 against a distractor mean 0.5, sd 0.1, unanswerable queries have two distractors with mean 0.5), withholding by gap at a threshold calibrated on the calibration split to an accepted-wrong rate of 0.05 gives higher answered coverage than max-score withholding calibrated to the same budget at rho=0.9, and the advantage (gap coverage minus max coverage) is non-decreasing over the rho grid up to noise 0.01.
+
+Implementation choices fixed before the run: noise_i = 0.1 * (sqrt(rho) * z + sqrt(1-rho) * e_i), z shared and e_i independent standard normals, so rho is the correlation of the two scores; scores are sorted so rank 1 is the larger; threshold uses the rule (wrong+1)/(accepted+1) <= 0.05 on the calibration split; coverage is the share of answerable test queries answered.
+
+Metric: /coverage_at_budget/gap_minus_max_at_rho_0_90 (expected 0.02-0.30).
+
+Falsifier: gap_minus_max at rho=0.9 at or below 0.0 or above 0.30, or the realised accepted-wrong rate of either rule on the test split differing from 0.05 by more than 0.02, or the advantage decreasing by more than 0.01 anywhere over the rho grid.
+
+Synthetic fixture; the Gaussian score model and correlation form are assumptions, not measured retriever output.
