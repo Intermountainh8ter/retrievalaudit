@@ -358,3 +358,7 @@ to match risk at 90% coverage. Risk at 90% coverage was 0.12635 for shape A and 
 ### Link-failure sim
 
 `results/1796-link-failure-sim.json` gives each of 3000 synthetic correct answers one citation link whose fetch fails independently per attempt (seed 7). At a failure rate of 0.10 a withhold-on-failure verifier lost 0.10733 of correct answers (`/link_failure_sim/lost_correct_share_no_recheck_at_q_0_10`), inside the pre-registered 0.09-0.11 range; one re-check cut the loss to 0.011 (`/link_failure_sim/lost_correct_share_one_recheck_at_q_0_10`), under the 0.02 bound. Synthetic fixture; independence of failures across attempts is an assumption, not a measured link-failure rate.
+
+### Multi-link gates
+
+`results/1800-link-multi-sim.json` gives each of 20000 synthetic correct answers n independent citation links failing at rate q (seed 7). At q = 0.10 and n = 5 a strict gate (withhold if any link fails) withheld 0.4085 of answers (`/link_multi_sim/strict_withhold_share_at_q_0_10_n_5`), inside the pre-registered 0.39-0.43 range; a lenient gate (withhold on two or more failures) withheld 0.08315 (`/link_multi_sim/lenient_withhold_share_at_q_0_10_n_5`). The strict share was monotone nondecreasing over the grid (`/link_multi_sim/strict_monotone_nondecreasing`). Synthetic fixture; independence of link failures is an assumption, not a measured rate.

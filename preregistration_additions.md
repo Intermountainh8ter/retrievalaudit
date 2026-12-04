@@ -470,3 +470,15 @@ Metric: /link_failure_sim/lost_correct_share_no_recheck_at_q_0_10 (expected 0.09
 Falsifier: no-re-check lost share at q = 0.10 outside 0.09-0.11, or one-re-check share above 0.02.
 
 Synthetic fixture; independence of failures across attempts is an assumption, not a measured link-failure rate.
+
+## 2026-12-04T23:10:19Z link-multi-sim proposal:ba19fb33bd1496369b0576a8e0c2ae56f96c56f0d07172466116b8313a9b2bc3
+
+Hypothesis: on 20000 synthetic correct answers (seed 7), each with n independent citation links failing at rate q, a strict gate (withhold if any link fails) withholds at least 0.39 and at most 0.43 of answers at q = 0.10 and n = 5; the lenient gate (withhold if two or more links fail) withholds at most 0.10 at the same point; the strict share is monotone nondecreasing in both q and n over the grid.
+
+Implementation choices fixed before the run: grid q in {0.05, 0.08, 0.10, 0.14, 0.18}, n in 1..=10; one seeded Pcg64Mcg stream of 10 uniform draws per answer reused across the grid; a link fails if its draw is below q (first n draws used).
+
+Metric: /link_multi_sim/strict_withhold_share_at_q_0_10_n_5 (expected 0.39-0.43).
+
+Falsifier: strict share at q=0.10, n=5 outside 0.39-0.43, or lenient share above 0.10 at that point, or non-monotone strict share on the grid.
+
+Synthetic fixture; independence of link failures is an assumption, not a measured rate.

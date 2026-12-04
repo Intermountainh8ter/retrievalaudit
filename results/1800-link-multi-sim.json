@@ -1,0 +1,326 @@
+{
+  "link_multi_sim": {
+    "grid": [
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.0,
+        "links": 1,
+        "strict_withhold_share": 0.05185
+      },
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.00275,
+        "links": 2,
+        "strict_withhold_share": 0.09695
+      },
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.00795,
+        "links": 3,
+        "strict_withhold_share": 0.1403
+      },
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.01415,
+        "links": 4,
+        "strict_withhold_share": 0.184
+      },
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.0232,
+        "links": 5,
+        "strict_withhold_share": 0.2236
+      },
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.03305,
+        "links": 6,
+        "strict_withhold_share": 0.26145
+      },
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.04375,
+        "links": 7,
+        "strict_withhold_share": 0.29965
+      },
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.05655,
+        "links": 8,
+        "strict_withhold_share": 0.33775
+      },
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.0703,
+        "links": 9,
+        "strict_withhold_share": 0.37065
+      },
+      {
+        "failure_rate": 0.05,
+        "lenient_withhold_share": 0.0872,
+        "links": 10,
+        "strict_withhold_share": 0.40255
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.0,
+        "links": 1,
+        "strict_withhold_share": 0.0835
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.0062,
+        "links": 2,
+        "strict_withhold_share": 0.15425
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.01865,
+        "links": 3,
+        "strict_withhold_share": 0.22045
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.03395,
+        "links": 4,
+        "strict_withhold_share": 0.283
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.05445,
+        "links": 5,
+        "strict_withhold_share": 0.33995
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.07865,
+        "links": 6,
+        "strict_withhold_share": 0.3917
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.10485,
+        "links": 7,
+        "strict_withhold_share": 0.43995
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.13155,
+        "links": 8,
+        "strict_withhold_share": 0.48795
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.15925,
+        "links": 9,
+        "strict_withhold_share": 0.5296
+      },
+      {
+        "failure_rate": 0.08,
+        "lenient_withhold_share": 0.1915,
+        "links": 10,
+        "strict_withhold_share": 0.5676
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.0,
+        "links": 1,
+        "strict_withhold_share": 0.103
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.0091,
+        "links": 2,
+        "strict_withhold_share": 0.1913
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.02815,
+        "links": 3,
+        "strict_withhold_share": 0.2701
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.053,
+        "links": 4,
+        "strict_withhold_share": 0.34315
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.08315,
+        "links": 5,
+        "strict_withhold_share": 0.4085
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.1157,
+        "links": 6,
+        "strict_withhold_share": 0.46715
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.15265,
+        "links": 7,
+        "strict_withhold_share": 0.51915
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.18995,
+        "links": 8,
+        "strict_withhold_share": 0.5694
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.22635,
+        "links": 9,
+        "strict_withhold_share": 0.6141
+      },
+      {
+        "failure_rate": 0.1,
+        "lenient_withhold_share": 0.2677,
+        "links": 10,
+        "strict_withhold_share": 0.6531
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.0,
+        "links": 1,
+        "strict_withhold_share": 0.1427
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.01975,
+        "links": 2,
+        "strict_withhold_share": 0.26065
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.0544,
+        "links": 3,
+        "strict_withhold_share": 0.36245
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.0994,
+        "links": 4,
+        "strict_withhold_share": 0.4483
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.14765,
+        "links": 5,
+        "strict_withhold_share": 0.52785
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.2013,
+        "links": 6,
+        "strict_withhold_share": 0.59185
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.2582,
+        "links": 7,
+        "strict_withhold_share": 0.64635
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.3145,
+        "links": 8,
+        "strict_withhold_share": 0.69765
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.3668,
+        "links": 9,
+        "strict_withhold_share": 0.7412
+      },
+      {
+        "failure_rate": 0.14,
+        "lenient_withhold_share": 0.4222,
+        "links": 10,
+        "strict_withhold_share": 0.7771
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.0,
+        "links": 1,
+        "strict_withhold_share": 0.18475
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.03235,
+        "links": 2,
+        "strict_withhold_share": 0.3323
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.08865,
+        "links": 3,
+        "strict_withhold_share": 0.45215
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.15625,
+        "links": 4,
+        "strict_withhold_share": 0.54795
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.22705,
+        "links": 5,
+        "strict_withhold_share": 0.63145
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.2994,
+        "links": 6,
+        "strict_withhold_share": 0.6958
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.37215,
+        "links": 7,
+        "strict_withhold_share": 0.749
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.4417,
+        "links": 8,
+        "strict_withhold_share": 0.7968
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.50635,
+        "links": 9,
+        "strict_withhold_share": 0.8339
+      },
+      {
+        "failure_rate": 0.18,
+        "lenient_withhold_share": 0.5673,
+        "links": 10,
+        "strict_withhold_share": 0.8647
+      }
+    ],
+    "lenient_withhold_share_at_q_0_10_n_5": 0.08315,
+    "n_answers": 20000,
+    "seed": 7,
+    "strict_monotone_nondecreasing": true,
+    "strict_withhold_share_at_q_0_10_n_5": 0.4085
+  },
+  "provenance": {
+    "command": "retrievalaudit link-multi-sim --seed 7 --n-answers 20000 --out results/1800-link-multi-sim.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T23:10:42Z",
+    "wall_s": 0.013563607
+  }
+}

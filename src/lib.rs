@@ -20,6 +20,7 @@ pub mod citefaith;
 pub mod coverage;
 pub mod deletion_leak;
 pub mod linkfail;
+pub mod linkmulti;
 pub mod fdrsim;
 pub mod ladder;
 pub mod paraphrase;
