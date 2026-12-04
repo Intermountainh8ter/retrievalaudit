@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "command": "retrievalaudit shift-coverage --seed 7 --n 20000 --out results/1747-shift-coverage.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T18:39:29Z",
+    "wall_s": 0.011968339
+  },
+  "shift": {
+    "alpha": 0.1,
+    "by_delta": {
+      "0_00": {
+        "accepted_wrong_rate": 0.10017208586178789,
+        "delta": 0.0,
+        "gap": 0.00017208586178787955,
+        "n_accepted": 11041,
+        "n_accepted_wrong": 1106
+      },
+      "0_25": {
+        "accepted_wrong_rate": 0.14715719063545152,
+        "delta": 0.25,
+        "gap": 0.04715719063545151,
+        "n_accepted": 11362,
+        "n_accepted_wrong": 1672
+      },
+      "0_50": {
+        "accepted_wrong_rate": 0.19263105835806132,
+        "delta": 0.5,
+        "gap": 0.09263105835806132,
+        "n_accepted": 12132,
+        "n_accepted_wrong": 2337
+      },
+      "0_75": {
+        "accepted_wrong_rate": 0.22964426877470356,
+        "delta": 0.75,
+        "gap": 0.12964426877470356,
+        "n_accepted": 12650,
+        "n_accepted_wrong": 2905
+      },
+      "1_00": {
+        "accepted_wrong_rate": 0.27268060139347267,
+        "delta": 1.0,
+        "gap": 0.17268060139347266,
+        "n_accepted": 13635,
+        "n_accepted_wrong": 3718
+      }
+    },
+    "gap_at_delta_0_00": 0.00017208586178787955,
+    "gap_at_delta_0_25": 0.04715719063545151,
+    "gap_at_delta_0_50": 0.09263105835806132,
+    "gap_at_delta_0_75": 0.12964426877470356,
+    "gap_at_delta_1_00": 0.17268060139347266,
+    "gap_non_decreasing": true,
+    "n": 20000,
+    "p_correct": 0.6,
+    "threshold": 1.086969839197474
+  }
+}

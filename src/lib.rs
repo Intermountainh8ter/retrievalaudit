@@ -22,6 +22,7 @@ pub mod paraphrase;
 pub mod pinpoint;
 pub mod abstention_flip;
 pub mod sharedwrong;
+pub mod shiftcoverage;
 pub mod strictness;
 pub mod systemrank;
 pub mod supportforms;

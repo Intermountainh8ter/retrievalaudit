@@ -356,3 +356,13 @@ Falsifier: false share of withholds at share 0.50 outside 0.10-0.18, or at share
 0.60, or the answerable false-withhold range across shares at or above 0.03.
 
 Synthetic fixture; the Gaussian score model and class means are assumptions, not measured verifier output.
+
+## 2026-12-04T18:39:22Z shift-coverage proposal:59477d026b8159d75056a96c0274ac7381d51a3ffc46604f9621e6c487d5b9dd
+
+Hypothesis: on a synthetic fixture (seed 7, 20000 calibration and 20000 test questions per shift, 60% correct answers, verifier score Normal(2,1) for correct and Normal(0,1) for wrong answers, split-conformal threshold for alpha=0.1 using the rule (wrong+1)/(accepted+1) <= alpha), the realised accepted-wrong rate with no shift is within 0.02 of alpha, and when the wrong-answer score mean is shifted up by 0.5 standard deviations at test time the realised accepted-wrong rate exceeds alpha by between 0.05 and 0.12, with the gap non-decreasing over the shift grid 0, 0.25, 0.5, 0.75, 1.0.
+
+Metric: /shift/gap_at_delta_0_50 (expected 0.05-0.12; analytic about 0.08).
+
+Falsifier: gap at delta 0.5 outside 0.05-0.12, or the unshifted gap more than 0.02 in absolute value, or the gap decreasing anywhere over the shift grid.
+
+Synthetic fixture; the Gaussian score model, class shares and shift form are assumptions, not measured verifier output.

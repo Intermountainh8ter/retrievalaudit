@@ -134,6 +134,17 @@ pre-registered 0.86-0.92 range (analytic 0.890625,
 fell as chunk size grew (`/citation_support/monotone_in_chunk_size`, true).
 Synthetic geometry only; it says nothing about real indexes or verifiers.
 
+
+### Shift coverage
+
+`results/1747-shift-coverage.json` calibrates a withholding threshold for an accepted-wrong
+budget of 0.1 on 20000 synthetic questions (seed 7, 60% correct, Normal scores) and tests it on
+sets whose wrong-answer scores are shifted up. With no shift the gap between realised
+accepted-wrong rate and the budget was 0.00017 (`/shift/gap_at_delta_0_00`); at a 0.5 sd shift it
+was 0.0926 (`/shift/gap_at_delta_0_50`), inside the pre-registered 0.05-0.12 range, and the gap
+was non-decreasing over the grid (`/shift/gap_non_decreasing`). Synthetic fixture; the Gaussian
+model and the shift form are assumptions.
+
 ## What is openly deferred (§9)
 
 - No live retriever / generator drivers. The scaffold scores
