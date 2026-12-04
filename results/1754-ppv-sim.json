@@ -1,0 +1,80 @@
+{
+  "ppv_sim": {
+    "fpr": 0.1,
+    "grid": [
+      {
+        "base_rate": 0.01,
+        "single_check_false_withhold_share": 0.9165321650910768,
+        "single_check_withheld": 21685,
+        "two_check_false_withhold_share": 0.549113425274416,
+        "two_check_withheld": 3553
+      },
+      {
+        "base_rate": 0.02,
+        "single_check_false_withhold_share": 0.8426568845801127,
+        "single_check_withheld": 22899,
+        "two_check_false_withhold_share": 0.3704572098475967,
+        "two_check_withheld": 5118
+      },
+      {
+        "base_rate": 0.05,
+        "single_check_false_withhold_share": 0.6811209862385321,
+        "single_check_withheld": 27904,
+        "two_check_false_withhold_share": 0.18975659229208924,
+        "two_check_withheld": 9860
+      },
+      {
+        "base_rate": 0.1,
+        "single_check_false_withhold_share": 0.4994654512716633,
+        "single_check_withheld": 35544,
+        "two_check_false_withhold_share": 0.10284024328999498,
+        "two_check_withheld": 17921
+      },
+      {
+        "base_rate": 0.2,
+        "single_check_false_withhold_share": 0.3077175065035167,
+        "single_check_withheld": 51895,
+        "two_check_false_withhold_share": 0.04731582205713275,
+        "two_check_withheld": 33921
+      },
+      {
+        "base_rate": 0.3,
+        "single_check_false_withhold_share": 0.20910000883210175,
+        "single_check_withheld": 67934,
+        "two_check_false_withhold_share": 0.02961654995284628,
+        "two_check_withheld": 49837
+      },
+      {
+        "base_rate": 0.5,
+        "single_check_false_withhold_share": 0.10031785255228624,
+        "single_check_withheld": 100361,
+        "two_check_false_withhold_share": 0.012237719830200122,
+        "two_check_withheld": 82450
+      }
+    ],
+    "low_base_rate": 0.02,
+    "n_answers_per_base_rate": 200000,
+    "tpr": 0.9
+  },
+  "provenance": {
+    "command": "retrievalaudit ppv-sim --seed 7 --n 200000 --out results/1754-ppv-sim.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T19:08:36Z",
+    "wall_s": 0.159134067
+  },
+  "single_check": {
+    "false_withhold_share_at_low_base_rate": 0.8426568845801127
+  },
+  "two_check": {
+    "false_withhold_share_at_low_base_rate": 0.3704572098475967
+  }
+}

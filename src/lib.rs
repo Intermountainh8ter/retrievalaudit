@@ -21,6 +21,7 @@ pub mod fdrsim;
 pub mod ladder;
 pub mod paraphrase;
 pub mod pinpoint;
+pub mod ppvsim;
 pub mod abstention_flip;
 pub mod scoregap;
 pub mod sharedwrong;

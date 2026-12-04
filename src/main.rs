@@ -227,6 +227,15 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Model-free false-withhold share of single-check vs two-check withholding over a base-rate grid.
+    PpvSim {
+        #[arg(long, default_value_t = 7)]
+        seed: u64,
+        #[arg(long, default_value_t = 200000)]
+        n: usize,
+        #[arg(long)]
+        out: PathBuf,
+    },
     /// Model-free chunk-support check: share of 8-token spans whole inside one chunk, per chunk size and overlap.
     ChunkSupport {
         #[arg(long, default_value_t = 7)]
@@ -676,6 +685,25 @@ fn main() -> anyhow::Result<()> {
                 "started_at": utc_iso(started),
                 "seeds": [seed],
                 "command": format!("retrievalaudit fdr-sim --seed {seed} --n {n} --out {}", out.display()),
+                "hardware": "cpu",
+                "wall_s": t0.elapsed().as_secs_f64(),
+                "data_sources": [{"url": "synthetic: generated in-crate from seed, no external data", "license": "MIT"}],
+            });
+            if let Some(d) = out.parent() {
+                std::fs::create_dir_all(d)?;
+            }
+            std::fs::write(&out, serde_json::to_string_pretty(&doc)? + "\n")?;
+        }
+        Cmd::PpvSim { seed, n, out } => {
+            let t0 = std::time::Instant::now();
+            let started = std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)?
+                .as_secs();
+            let mut doc = retrievalaudit::ppvsim::run_ppv_sim(seed, n);
+            doc["provenance"] = serde_json::json!({
+                "started_at": utc_iso(started),
+                "seeds": [seed],
+                "command": format!("retrievalaudit ppv-sim --seed {seed} --n {n} --out {}", out.display()),
                 "hardware": "cpu",
                 "wall_s": t0.elapsed().as_secs_f64(),
                 "data_sources": [{"url": "synthetic: generated in-crate from seed, no external data", "license": "MIT"}],

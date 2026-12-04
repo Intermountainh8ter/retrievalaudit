@@ -390,3 +390,15 @@ Metric: /fdr_sim/bh_kept_false_discovery_proportion (expected 0.02-0.04).
 Falsifier: BH kept false-discovery proportion below 0.02 or above 0.04, or the answer-level rule keeping a share of supported sentences at or above BH's.
 
 Synthetic fixture; the Gaussian score model, independence of sentences within an answer and the unsupported share are assumptions, not measured verifier output.
+
+## 2026-12-04T19:08:30Z ppv-sim proposal:9f21b138d1b2b9899f901a88711dce7e85ead64965f2acc4d9c36a1243a2311c
+
+Hypothesis: with base rate 0.02 of unsupported citations, verifier TPR 0.90 and FPR 0.10 (n=200000, seed 7), a single-check withhold rule has a false-withhold share (supported answers among withheld) within 0.80-0.89, and requiring two independent checks to both flag lowers it to within 0.30-0.46.
+
+Implementation choices fixed before the run: each of n answers is unsupported with the base rate; each check flags independently with probability TPR if unsupported and FPR if supported; the two-check rule withholds when both checks flag; false-withhold share is supported withheld divided by withheld. A base-rate grid {0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.5} is also reported.
+
+Metric: /two_check/false_withhold_share_at_low_base_rate (expected 0.30-0.46; analytic about 0.377). Single-check comparison at /single_check/false_withhold_share_at_low_base_rate (analytic about 0.845).
+
+Falsifier: the two-check false-withhold share at base rate 0.02 falls outside 0.30-0.46, or is not below the single-check share.
+
+Synthetic fixture; independence of the two checks and fixed TPR/FPR are assumptions, not measured verifier behaviour.

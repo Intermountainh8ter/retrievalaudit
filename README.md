@@ -314,3 +314,12 @@ the pre-registered 0.02-0.04 range. BH kept 0.1872 of supported sentences
 (`/fdr_sim/answer_level_kept_share_of_supported`), whose kept false-discovery proportion was 0.0935
 (`/fdr_sim/answer_level_kept_false_discovery_proportion`). Synthetic Gaussian scores with independent
 sentences; the unsupported share of 0.3 is an assumption.
+
+### PPV of withholding
+
+`results/1754-ppv-sim.json` sweeps the base rate of unsupported citations for a verifier with TPR 0.9 and
+FPR 0.1 (200000 synthetic answers per base rate, seed 7). At base rate 0.02 the single-check rule's
+false-withhold share (supported answers among withheld) was 0.8427
+(`/single_check/false_withhold_share_at_low_base_rate`) and the rule requiring two independent checks to
+both flag gave 0.3705 (`/two_check/false_withhold_share_at_low_base_rate`), inside the pre-registered
+0.30-0.46 range. Synthetic fixture; independence of the two checks and fixed TPR/FPR are assumptions.
