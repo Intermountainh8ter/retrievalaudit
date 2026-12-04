@@ -446,3 +446,15 @@ Metric: /union_minus_intersection/kept_unsupported_rate_gap (expected -0.035 to 
 Falsifier: gap outside [-0.035, -0.018] at correlation 0.8, or absolute gap at correlation 0.0 not larger than at 0.8, or withhold-if-either not withholding more supported claims at some tested correlation.
 
 Synthetic fixture; Gaussian scores and the shared-noise model are assumptions, not measured verifier output.
+
+## 2026-12-04T21:10:43Z deletion-leak-sim proposal:6f019d70733de8b7a83e927f5ce29006f37bfc50bcd75d53d398f710e86b55fe
+
+Hypothesis: in a synthetic index where each query visits 8 items drawn uniformly (with replacement) from 10000, returns the top 5 visited items after tombstoned items are filtered out, and a fraction f of items is tombstoned, a result-only deletion audit (flags a query if a returned item is tombstoned) flags 0.0 of 2000 queries, while a path audit (flags a query if any visited item is tombstoned) flags at least 0.99 of them at f = 0.70, so the touch-minus-result gap is at least 0.99; the gap is monotone nondecreasing over f in {0.5, 0.6, 0.7, 0.8, 0.9}.
+
+Implementation choices fixed before the run: tombstoned set is the first round(f*10000) item ids of a seeded permutation; the same 2000 queries (visit lists) are reused across f from one seeded Pcg64Mcg stream; seed 7.
+
+Metric: /summary/touch_rate_minus_result_rate_at_f_0_70 (expected 0.99-1.0).
+
+Falsifier: gap below 0.99 at f = 0.70, or a gap that decreases between adjacent grid fractions.
+
+Synthetic fixture; the result-only rate is zero by construction of the filter, so this quantifies only the size of the path-audit signal under a uniform-visit assumption, not any real index.

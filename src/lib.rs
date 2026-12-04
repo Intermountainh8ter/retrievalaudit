@@ -18,6 +18,7 @@ pub mod auditsizesim;
 pub mod chunksupport;
 pub mod citefaith;
 pub mod coverage;
+pub mod deletion_leak;
 pub mod fdrsim;
 pub mod ladder;
 pub mod paraphrase;

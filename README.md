@@ -350,3 +350,7 @@ to match risk at 90% coverage. Risk at 90% coverage was 0.12635 for shape A and 
 ### Two-verifier rule
 
 `results/1761-two-verifier-sim.json` draws two synthetic Normal-score verifiers (means +1 and -1, 20% unsupported claims, 200000 claims, seed 7) with shared noise. At noise correlation 0.8 the kept-set unsupported rate under withhold-if-either minus that under withhold-if-both was -0.026863662176059944 (`/union_minus_intersection/kept_unsupported_rate_gap`), inside the pre-registered -0.035 to -0.018 range. The absolute gap at correlation 0.0 was larger (`/union_minus_intersection/abs_gap_at_corr_0_0_larger_than_at_0_8`), and withhold-if-either withheld more supported claims at every tested correlation (`/union_minus_intersection/either_withholds_more_supported_at_every_corr`). Synthetic fixture; Gaussian scores and the shared-noise model are assumptions.
+
+### Deletion leak
+
+`results/1779-deletion-leak-sim.json` tombstones a fraction of a 10000-item synthetic index; each of 2000 queries visits 8 uniformly drawn items and returns the top 5 non-tombstoned. A result-only audit flagged 0.0 of queries at every deleted fraction by construction, while a path audit that flags any visited tombstoned item had a touch-minus-result gap of 1.0 at f = 0.70 (`/summary/touch_rate_minus_result_rate_at_f_0_70`), inside the pre-registered 0.99-1.0 range; the gap was monotone nondecreasing (`/summary/gap_monotone_nondecreasing`). Synthetic fixture; the uniform-visit model is an assumption.
