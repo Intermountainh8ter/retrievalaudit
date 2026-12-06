@@ -36,6 +36,7 @@ pub mod strictness;
 pub mod systemrank;
 pub mod supportforms;
 pub mod threshold_sweep;
+pub mod verifieragreement;
 pub mod verifierspread;
 pub mod withhold;
 pub mod withhold_cause;

@@ -494,3 +494,13 @@ Metric: /withhold_floor/false_withhold_share_at_reject_0_30 (expected 0.29-0.31)
 Falsifier: false-withhold share at 0.30 outside 0.29-0.31, or unsupported-delivered share there outside 0.017-0.023, or the floor not lowest in unsupported-delivered share, or its net-useful not below every verifier with reject rate at or under 0.50.
 
 Synthetic fixture; independent verifier errors are an assumption, not a measured rate.
+
+## 2026-12-06T05:43:50Z verifier-agreement proposal:a03002e424d8860b21c19a44c4388271c0118462e23303bde255e5bca5af423b
+
+Hypothesis: with 20000 synthetic citations per cell (seed 7), a per-item replaced-token share uniform over 0..8 of 8 tokens for unsupported items, 0.1 per-token paraphrase noise on supported items, and flag rules overlap<0.8 versus overlap<0.5, the Jaccard agreement of the two flag sets at planted rate 0.5 is between 0.40 and 0.52 (analytic expectation about 0.46), well below 1 although both verifiers see identical items.
+
+Metric: /negative_agreement/0.5/agreement (expected 0.40-0.52).
+
+Falsifier: agreement at planted rate 0.5 outside 0.40-0.52, or at least 0.9.
+
+Synthetic fixture; the replacement model is an assumption, not a measured rate.

@@ -1,0 +1,54 @@
+{
+  "bootstrap_resamples": 200,
+  "n_citations": 20000,
+  "negative_agreement": {
+    "0.1": {
+      "agreement": 0.18632921482662415,
+      "ci95": [
+        0.17649426443952507,
+        0.19688301440126257
+      ],
+      "flag_rate_overlap_lt_0_5": 0.04675,
+      "flag_rate_overlap_lt_0_8": 0.2509,
+      "planted_rate": 0.1
+    },
+    "0.25": {
+      "agreement": 0.3328272092317036,
+      "ci95": [
+        0.32027929568913177,
+        0.3444410784610724
+      ],
+      "flag_rate_overlap_lt_0_5": 0.1096,
+      "flag_rate_overlap_lt_0_8": 0.3293,
+      "planted_rate": 0.25
+    },
+    "0.5": {
+      "agreement": 0.4607621009268795,
+      "ci95": [
+        0.4513521914827479,
+        0.4707749001944928
+      ],
+      "flag_rate_overlap_lt_0_5": 0.2237,
+      "flag_rate_overlap_lt_0_8": 0.4855,
+      "planted_rate": 0.5
+    }
+  },
+  "provenance": {
+    "command": "retrievalaudit verifier-agreement --seed 7 --n 20000 --out results/2039-verifier-agreement.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T05:44:08Z",
+    "wall_s": 0.228056848
+  },
+  "seed": 7,
+  "span_tokens": 8,
+  "supported_token_noise": 0.1
+}

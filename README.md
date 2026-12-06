@@ -366,3 +366,7 @@ to match risk at 90% coverage. Risk at 90% coverage was 0.12635 for shape A and 
 ### Withhold floor
 
 `results/1801-withhold-floor-sim.json` sweeps a citation verifier's false-reject rate on 20000 synthetic answers (seed 7, unsupported share 0.2, miss rate on unsupported answers 0.1). At a false-reject rate of 0.3 it withheld 0.2961598501404933 of supported answers (`/withhold_floor/false_withhold_share_at_reject_0_30`), inside the pre-registered 0.29-0.31 range, and delivered 0.0209 of all answers as unsupported (`/withhold_floor/unsupported_delivered_share_at_reject_0_30`). The always-withhold responder had the lowest unsupported-delivered share on the grid (`/withhold_floor/always_withhold_lowest_unsupported_delivered`) and a net-useful score of 0.0, below every verifier at or under 0.5 false-reject (`/withhold_floor/always_withhold_net_below_verifiers_reject_le_0_50`). Synthetic fixture; independent verifier errors are an assumption.
+
+### Verifier agreement
+
+`results/2039-verifier-agreement.json` runs a 0.8 and a 0.5 token-overlap verifier on the same 20000 synthetic 8-token citations (seed 7) and reports the Jaccard agreement of their flag sets. At a planted unsupported rate of 0.5 the agreement was 0.4608 (`/negative_agreement/0.5/agreement`), inside the pre-registered 0.40-0.52 range, so the two verifiers flagged largely different items although both saw identical input. Synthetic fixture; the replaced-token model is an assumption, not a measured rate.
