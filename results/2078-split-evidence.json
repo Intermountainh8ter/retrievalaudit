@@ -1,0 +1,36 @@
+{
+  "per_type": {
+    "split_evidence": {
+      "analytic_per_passage": 0.9296875,
+      "claim_tokens": 8,
+      "joint_passage": {
+        "ci95_hi": 0.0,
+        "ci95_lo": 0.0,
+        "false_withhold_rate": 0.0,
+        "n": 2000
+      },
+      "min_match_tokens": 7,
+      "per_passage": {
+        "ci95_hi": 0.938,
+        "ci95_lo": 0.915,
+        "false_withhold_rate": 0.9265,
+        "n": 2000
+      }
+    }
+  },
+  "provenance": {
+    "command": "retrievalaudit split-evidence --seed 7 --n 2000 --out results/2078-split-evidence.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T08:46:04Z",
+    "wall_s": 0.04260218
+  }
+}

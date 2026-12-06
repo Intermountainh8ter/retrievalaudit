@@ -32,6 +32,7 @@ pub mod riskcoveragesim;
 pub mod twoverifiersim;
 pub mod abstention_flip;
 pub mod scoregap;
+pub mod splitevidence;
 pub mod sharedwrong;
 pub mod shiftcoverage;
 pub mod strictness;

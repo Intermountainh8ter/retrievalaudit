@@ -382,3 +382,13 @@ to match risk at 90% coverage. Risk at 90% coverage was 0.12635 for shape A and 
 ### Distractor ladder
 
 `results/2067-distractor-ladder.json` adds 0, 1, 2 and 4 planted distractor passages to a gold passage (20000 synthetic questions per rung, seed 7) and counts how often a stub reader citing the highest token overlap cites a distractor. The rate rose from 0.0 at 0 distractors to 0.2463, 0.3695 and 0.51545 at 1, 2 and 4 (`/ladder/distractor_citation_rate_at_max_rung`), inside the pre-registered 0.50-0.75 range and below the uniform random-citation floor of 0.8 (`/ladder/random_floor_at_max_rung`); the ladder was strictly increasing (`/ladder/strictly_increasing`). Synthetic fixture; independent per-token matches are an assumption, not a measured retriever.
+
+### Split evidence
+
+`results/2078-split-evidence.json` spreads the 8 cited tokens of 2000 supported synthetic claims
+over two retrieved passages (each token in either passage with probability 0.5, seed 7). A
+per-passage 0.8 token-overlap verifier falsely withheld 0.9265
+(`/per_type/split_evidence/per_passage/false_withhold_rate`), inside the pre-registered 0.90-0.96
+range, with a bootstrap interval of 0.915 to 0.938; a joint-passage verifier over the concatenation
+withheld 0.0 (`/per_type/split_evidence/joint_passage/false_withhold_rate`). Synthetic fixture;
+independent token placement is an assumption, not a measured retriever behaviour.

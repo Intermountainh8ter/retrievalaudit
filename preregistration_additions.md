@@ -534,3 +534,13 @@ Metric: /ladder/distractor_citation_rate_at_max_rung (expected 0.50-0.75).
 Falsifier: the rate at 4 distractors outside 0.50-0.75, or any rung's rate not above the previous rung's, or the rate at 4 distractors at or above 0.80.
 
 Synthetic fixture; independent per-token matches are an assumption, not a measured retriever behaviour.
+
+## 2026-12-06T08:45:48Z split-evidence proposal:7a9d240d02b84b54d4a42cc32e54d9e5232d13429ec7f0fb20ba1e08998d90d2
+
+Hypothesis: on a synthetic fixture (seed 7, 2000 supported claims, 8 cited tokens each placed independently in passage A or B with probability 0.5), a per-passage 0.8 token-overlap verifier falsely withholds between 0.90 and 0.96 of claims (accepted only if at least 7 of 8 tokens land in one passage), while a joint-passage verifier over the concatenation withholds 0.0.
+
+Metric: /per_type/split_evidence/per_passage/false_withhold_rate (expected 0.90-0.96).
+
+Falsifier: the per-passage rate outside 0.90-0.96, or the joint-passage rate above 0.0.
+
+Synthetic fixture; independent placement of tokens is an assumption, not a measured retriever behaviour.
