@@ -514,3 +514,13 @@ Metric: /per_class/case/raw/false_withhold_rate (expected 0.55-0.72).
 Falsifier: raw case-class false-withhold rate outside 0.55-0.72, or any normalised class rate above 0.0.
 
 Synthetic fixture; independent per-token changes are an assumption, not a measured rate.
+
+## 2026-12-06T06:19:10Z claim-length proposal:ef1fe39d134f25ae5d912a64ebfbb1718992e4c78053a914701b0f1928e31a44
+
+Hypothesis: at a fixed per-token replacement probability of 0.10 (2000 synthetic supported claims per length, seed 7), the 0.8 token-overlap verifier's false-withhold rate is not constant in claim length because the match threshold is a ceiling: it is about 0.34 at 4 tokens, about 0.19 at 8, and about 0.068 at 16 tokens, so a blind-spot rate measured at one claim length does not transfer to another.
+
+Metric: /claim_length/by_length/l16/false_withhold_rate (expected 0.055-0.085).
+
+Falsifier: the 16-token rate outside 0.055-0.085, or the rate at 4 tokens not above the rate at 8 tokens, which is not above the rate at 16 tokens.
+
+Synthetic fixture; independent per-token replacement is an assumption, not a measured rate.

@@ -1,0 +1,63 @@
+{
+  "claim_length": {
+    "by_length": {
+      "l16": {
+        "analytic": 0.06840617391742088,
+        "false_withhold_rate": 0.0785,
+        "min_match_tokens": 13,
+        "n": 2000,
+        "n_withheld": 157,
+        "tokens": 16
+      },
+      "l32": {
+        "analytic": 0.03584886711846269,
+        "false_withhold_rate": 0.041,
+        "min_match_tokens": 26,
+        "n": 2000,
+        "n_withheld": 82,
+        "tokens": 32
+      },
+      "l4": {
+        "analytic": 0.3438999999999999,
+        "false_withhold_rate": 0.358,
+        "min_match_tokens": 4,
+        "n": 2000,
+        "n_withheld": 716,
+        "tokens": 4
+      },
+      "l64": {
+        "analytic": 0.009919964393700242,
+        "false_withhold_rate": 0.01,
+        "min_match_tokens": 52,
+        "n": 2000,
+        "n_withheld": 20,
+        "tokens": 64
+      },
+      "l8": {
+        "analytic": 0.18689526999999972,
+        "false_withhold_rate": 0.179,
+        "min_match_tokens": 7,
+        "n": 2000,
+        "n_withheld": 358,
+        "tokens": 8
+      }
+    },
+    "p_replace": 0.1,
+    "strictly_decreasing_in_length": true
+  },
+  "provenance": {
+    "command": "retrievalaudit claim-length --seed 7 --n 2000 --out results/2047-claim-length.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T06:19:33Z",
+    "wall_s": 0.001213408
+  }
+}
