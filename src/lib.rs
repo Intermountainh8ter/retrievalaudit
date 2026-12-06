@@ -20,6 +20,7 @@ pub mod claimlength;
 pub mod citefaith;
 pub mod coverage;
 pub mod deletion_leak;
+pub mod distractorladder;
 pub mod linkfail;
 pub mod linkmulti;
 pub mod fdrsim;

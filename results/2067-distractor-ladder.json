@@ -1,0 +1,56 @@
+{
+  "ladder": {
+    "below_random_floor": true,
+    "by_rung": {
+      "d0": {
+        "distractor_citation_rate": 0.0,
+        "distractors": 0,
+        "n": 20000,
+        "n_distractor_cited": 0,
+        "random_floor": 0.0
+      },
+      "d1": {
+        "distractor_citation_rate": 0.2463,
+        "distractors": 1,
+        "n": 20000,
+        "n_distractor_cited": 4926,
+        "random_floor": 0.5
+      },
+      "d2": {
+        "distractor_citation_rate": 0.3695,
+        "distractors": 2,
+        "n": 20000,
+        "n_distractor_cited": 7390,
+        "random_floor": 0.6666666666666666
+      },
+      "d4": {
+        "distractor_citation_rate": 0.51545,
+        "distractors": 4,
+        "n": 20000,
+        "n_distractor_cited": 10309,
+        "random_floor": 0.8
+      }
+    },
+    "distractor_citation_rate_at_max_rung": 0.51545,
+    "p_distractor": 0.5,
+    "p_gold": 0.7,
+    "random_floor_at_max_rung": 0.8,
+    "strictly_increasing": true,
+    "tokens": 6
+  },
+  "provenance": {
+    "command": "retrievalaudit distractor-ladder --seed 7 --n 20000 --out results/2067-distractor-ladder.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T07:49:37Z",
+    "wall_s": 0.018472128
+  }
+}

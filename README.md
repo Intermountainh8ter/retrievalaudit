@@ -378,3 +378,7 @@ to match risk at 90% coverage. Risk at 90% coverage was 0.12635 for shape A and 
 ### Claim length
 
 `results/2047-claim-length.json` applies a per-token replacement probability of 0.10 to supported cited spans of 4 to 64 tokens (2000 synthetic claims per length, seed 7) and checks them with the 0.8 token-overlap verifier. The false-withhold rate at 16 tokens was 0.0785 (`/claim_length/by_length/l16/false_withhold_rate`), inside the pre-registered 0.055-0.085 range (exact binomial 0.0684, `/claim_length/by_length/l16/analytic`). It was 0.358 at 4 tokens (`/claim_length/by_length/l4/false_withhold_rate`) and 0.179 at 8 (`/claim_length/by_length/l8/false_withhold_rate`), and fell with length (`/claim_length/strictly_decreasing_in_length`). Synthetic fixture; independent per-token replacement is an assumption, not a measured rate.
+
+### Distractor ladder
+
+`results/2067-distractor-ladder.json` adds 0, 1, 2 and 4 planted distractor passages to a gold passage (20000 synthetic questions per rung, seed 7) and counts how often a stub reader citing the highest token overlap cites a distractor. The rate rose from 0.0 at 0 distractors to 0.2463, 0.3695 and 0.51545 at 1, 2 and 4 (`/ladder/distractor_citation_rate_at_max_rung`), inside the pre-registered 0.50-0.75 range and below the uniform random-citation floor of 0.8 (`/ladder/random_floor_at_max_rung`); the ladder was strictly increasing (`/ladder/strictly_increasing`). Synthetic fixture; independent per-token matches are an assumption, not a measured retriever.

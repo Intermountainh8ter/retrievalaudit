@@ -524,3 +524,13 @@ Metric: /claim_length/by_length/l16/false_withhold_rate (expected 0.055-0.085).
 Falsifier: the 16-token rate outside 0.055-0.085, or the rate at 4 tokens not above the rate at 8 tokens, which is not above the rate at 16 tokens.
 
 Synthetic fixture; independent per-token replacement is an assumption, not a measured rate.
+
+## 2026-12-06T07:49:22Z distractor-ladder proposal:b1db92b954ec4119efd4c2ff8ee74ec29cb0b053deceb204ade943d3e599deb6
+
+Hypothesis: on a synthetic fixture (seed 7, 20000 questions per rung, 6 question tokens; the gold passage matches each token with probability 0.7, each planted distractor with probability 0.5; a stub reader cites the passage with the highest token overlap, ties broken uniformly at random), the share of answers citing a distractor rises monotonically over rungs of 0, 1, 2 and 4 distractors and at 4 distractors lies between 0.50 and 0.75, below the uniform random-citation floor of 0.80.
+
+Metric: /ladder/distractor_citation_rate_at_max_rung (expected 0.50-0.75).
+
+Falsifier: the rate at 4 distractors outside 0.50-0.75, or any rung's rate not above the previous rung's, or the rate at 4 distractors at or above 0.80.
+
+Synthetic fixture; independent per-token matches are an assumption, not a measured retriever behaviour.
