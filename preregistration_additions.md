@@ -544,3 +544,13 @@ Metric: /per_type/split_evidence/per_passage/false_withhold_rate (expected 0.90-
 Falsifier: the per-passage rate outside 0.90-0.96, or the joint-passage rate above 0.0.
 
 Synthetic fixture; independent placement of tokens is an assumption, not a measured retriever behaviour.
+
+## 2026-12-06T10:15:17Z target-withhold proposal:69fc299fb2defb387837c4cb58d07e2b82b66b54828a58b0963ee1d939260521
+
+Hypothesis: with equal-variance Gaussian verifier scores, 20000 answerable and 20000 unanswerable synthetic questions (seed 7), and the threshold set at the empirical quantile where 0.133 of unanswerable questions are accepted, the false-withhold share of answerable questions is about 0.187 at separation d'=2.0, about 0.54 at d'=1.0 and about 0.03 at d'=3.0, and the d'=2.0 value is above 0.15.
+
+Metric: /summary/false_withhold_share_at_target_dprime_2_0 (expected 0.165-0.21).
+
+Falsifier: a false-withhold share at d'=2.0 outside 0.165-0.21, or a non-monotone decrease across d' in {1.0, 1.5, 2.0, 2.5, 3.0}.
+
+Synthetic fixture; Gaussian equal-variance scores are an assumption, not a measured verifier behaviour.

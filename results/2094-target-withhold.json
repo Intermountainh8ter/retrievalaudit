@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "command": "retrievalaudit target-withhold-sim --seed 7 --n 20000 --out results/2094-target-withhold.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T10:15:32Z",
+    "wall_s": 0.026071396
+  },
+  "summary": {
+    "false_withhold_share_at_target_dprime_1_0": 0.53005,
+    "false_withhold_share_at_target_dprime_2_0": 0.1847,
+    "false_withhold_share_at_target_dprime_3_0": 0.0264,
+    "monotone_decreasing": true
+  },
+  "target_withhold": {
+    "by_dprime": {
+      "1.0": {
+        "false_withhold_share": 0.53005,
+        "false_withholds": 10601,
+        "threshold": 1.1004403737249504,
+        "unanswerable_accept_rate": 0.133
+      },
+      "1.5": {
+        "false_withhold_share": 0.3557,
+        "false_withholds": 7114,
+        "threshold": 1.127998553825792,
+        "unanswerable_accept_rate": 0.133
+      },
+      "2.0": {
+        "false_withhold_share": 0.1847,
+        "false_withholds": 3694,
+        "threshold": 1.1036549397464315,
+        "unanswerable_accept_rate": 0.133
+      },
+      "2.5": {
+        "false_withhold_share": 0.0839,
+        "false_withholds": 1678,
+        "threshold": 1.1294353782356958,
+        "unanswerable_accept_rate": 0.133
+      },
+      "3.0": {
+        "false_withhold_share": 0.0264,
+        "false_withholds": 528,
+        "threshold": 1.1019869798933684,
+        "unanswerable_accept_rate": 0.133
+      }
+    },
+    "n_per_class": 20000,
+    "target_accept_rate": 0.133
+  }
+}

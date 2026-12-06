@@ -392,3 +392,7 @@ per-passage 0.8 token-overlap verifier falsely withheld 0.9265
 range, with a bootstrap interval of 0.915 to 0.938; a joint-passage verifier over the concatenation
 withheld 0.0 (`/per_type/split_evidence/joint_passage/false_withhold_rate`). Synthetic fixture;
 independent token placement is an assumption, not a measured retriever behaviour.
+
+### Target-withhold sim (SIMULATED)
+
+`results/2094-target-withhold.json` sets the verifier threshold so 0.133 of unanswerable questions are accepted (20000 per class, seed 7, equal-variance Gaussian scores). The false-withhold share of answerable questions was 0.1847 at d' = 2.0 (`/summary/false_withhold_share_at_target_dprime_2_0`), inside the pre-registered 0.165-0.21 range; 0.53005 at d' = 1.0 (`/summary/false_withhold_share_at_target_dprime_1_0`) and 0.0264 at d' = 3.0 (`/summary/false_withhold_share_at_target_dprime_3_0`). The decrease was monotone across the grid (`/summary/monotone_decreasing`). Synthetic scores; the Gaussian assumption is not a measured verifier.
