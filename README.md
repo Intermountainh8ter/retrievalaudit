@@ -370,3 +370,7 @@ to match risk at 90% coverage. Risk at 90% coverage was 0.12635 for shape A and 
 ### Verifier agreement
 
 `results/2039-verifier-agreement.json` runs a 0.8 and a 0.5 token-overlap verifier on the same 20000 synthetic 8-token citations (seed 7) and reports the Jaccard agreement of their flag sets. At a planted unsupported rate of 0.5 the agreement was 0.4608 (`/negative_agreement/0.5/agreement`), inside the pre-registered 0.40-0.52 range, so the two verifiers flagged largely different items although both saw identical input. Synthetic fixture; the replaced-token model is an assumption, not a measured rate.
+
+### Surface forms
+
+`results/2045-surface-forms.json` changes each of 8 tokens of a supported cited span at probability 0.25 by one raw-string surface change (2000 synthetic claims per class, seed 7). A raw whitespace-split 0.8 token-overlap verifier falsely withheld 0.655 of case-changed spans (`/per_class/case/raw/false_withhold_rate`), inside the pre-registered 0.55-0.72 range; the other classes were 0.622 to 0.6405 (`/per_class/punctuation/raw/false_withhold_rate`, `/per_class/nbsp/raw/false_withhold_rate`, `/per_class/hyphenation/raw/false_withhold_rate`, `/per_class/thousands/raw/false_withhold_rate`). The normalising verifier withheld 0.0 in every class (`/per_class/case/normalised/false_withhold_rate`). Synthetic fixture; independent per-token changes are an assumption, not a measured rate.

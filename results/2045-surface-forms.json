@@ -1,0 +1,82 @@
+{
+  "claim_tokens": 8,
+  "min_match_tokens": 7,
+  "p_change": 0.25,
+  "per_class": {
+    "case": {
+      "analytic_raw": 0.6329193115234375,
+      "n": 2000,
+      "normalised": {
+        "false_withhold_rate": 0.0,
+        "n_withheld": 0
+      },
+      "raw": {
+        "false_withhold_rate": 0.655,
+        "n_withheld": 1310
+      }
+    },
+    "hyphenation": {
+      "analytic_raw": 0.6329193115234375,
+      "n": 2000,
+      "normalised": {
+        "false_withhold_rate": 0.0,
+        "n_withheld": 0
+      },
+      "raw": {
+        "false_withhold_rate": 0.6405,
+        "n_withheld": 1281
+      }
+    },
+    "nbsp": {
+      "analytic_raw": 0.6329193115234375,
+      "n": 2000,
+      "normalised": {
+        "false_withhold_rate": 0.0,
+        "n_withheld": 0
+      },
+      "raw": {
+        "false_withhold_rate": 0.6335,
+        "n_withheld": 1267
+      }
+    },
+    "punctuation": {
+      "analytic_raw": 0.6329193115234375,
+      "n": 2000,
+      "normalised": {
+        "false_withhold_rate": 0.0,
+        "n_withheld": 0
+      },
+      "raw": {
+        "false_withhold_rate": 0.622,
+        "n_withheld": 1244
+      }
+    },
+    "thousands": {
+      "analytic_raw": 0.6329193115234375,
+      "n": 2000,
+      "normalised": {
+        "false_withhold_rate": 0.0,
+        "n_withheld": 0
+      },
+      "raw": {
+        "false_withhold_rate": 0.64,
+        "n_withheld": 1280
+      }
+    }
+  },
+  "provenance": {
+    "command": "retrievalaudit surface-forms --seed 7 --n 2000 --out results/2045-surface-forms.json",
+    "data_sources": [
+      {
+        "license": "MIT",
+        "url": "synthetic: generated in-crate from seed, no external data"
+      }
+    ],
+    "hardware": "cpu",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T06:10:52Z",
+    "wall_s": 0.025145309
+  }
+}

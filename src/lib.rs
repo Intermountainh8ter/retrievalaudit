@@ -35,6 +35,7 @@ pub mod shiftcoverage;
 pub mod strictness;
 pub mod systemrank;
 pub mod supportforms;
+pub mod surfaceforms;
 pub mod threshold_sweep;
 pub mod verifieragreement;
 pub mod verifierspread;

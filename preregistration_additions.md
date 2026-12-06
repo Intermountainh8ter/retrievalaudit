@@ -504,3 +504,13 @@ Metric: /negative_agreement/0.5/agreement (expected 0.40-0.52).
 Falsifier: agreement at planted rate 0.5 outside 0.40-0.52, or at least 0.9.
 
 Synthetic fixture; the replacement model is an assumption, not a measured rate.
+
+## 2026-12-06T06:10:10Z surface-forms proposal:d69ec4a7e1465b09a9a981e364f433bfb8e5642d6403b4c98fec8f8c57c0c01e
+
+Hypothesis: with 2000 synthetic supported claims per class (seed 7), each of 8 tokens of the cited span changed at probability 0.25 by the class's surface change (letter case, attached punctuation, unicode non-breaking space, hyphenation, thousands separator), a raw whitespace-split 0.8 token-overlap verifier falsely withholds between 0.55 and 0.72 of items in every surface class (binomial: at least 2 of 8 tokens changed), while the normalising verifier withholds 0.0 of them in every class.
+
+Metric: /per_class/case/raw/false_withhold_rate (expected 0.55-0.72).
+
+Falsifier: raw case-class false-withhold rate outside 0.55-0.72, or any normalised class rate above 0.0.
+
+Synthetic fixture; independent per-token changes are an assumption, not a measured rate.
